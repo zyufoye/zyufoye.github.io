@@ -284,7 +284,7 @@ mjx-container[display="true"] + br {
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">104</span>
+          <span class="site-state-item-count">103</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
@@ -295,7 +295,7 @@ mjx-container[display="true"] + br {
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">53</span>
+        <span class="site-state-item-count">52</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -320,141 +320,6 @@ mjx-container[display="true"] + br {
     </div>
 
     <div class="main-inner index posts-expand">
-
-    
-
-
-<div class="post-block">
-  
-  
-
-  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
-    <link itemprop="mainEntityOfPage" href="https://zyufoye.github.io/2026/03/02/%E7%89%A9%E7%90%86%E9%9A%94%E7%A6%BB%E6%8A%80%E6%9C%AF/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/uploads/kehan.jpg">
-      <meta itemprop="name" content="Aono">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Aono Note">
-      <meta itemprop="description" content="专注于网络安全学习与实践的个人博客，记录AI安全、攻防技术、漏洞分析、工具使用与踩坑经验。 不生产知识，只做知识的搬运工。">
-    </span>
-
-    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
-      <meta itemprop="name" content=" | Aono Note">
-      <meta itemprop="description" content="">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          <a href="/2026/03/02/%E7%89%A9%E7%90%86%E9%9A%94%E7%A6%BB%E6%8A%80%E6%9C%AF/" class="post-title-link" itemprop="url">物理隔离技术</a>
-        </h2>
-
-        <div class="post-meta-container">
-          <div class="post-meta">
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-calendar"></i>
-      </span>
-      <span class="post-meta-item-text">发表于</span>
-      
-
-      <time title="创建时间：2026-03-02 21:25:38 / 修改时间：21:26:19" itemprop="dateCreated datePublished" datetime="2026-03-02T21:25:38+08:00">2026-03-02</time>
-    </span>
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-folder"></i>
-      </span>
-      <span class="post-meta-item-text">分类于</span>
-        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-          <a href="/categories/%E8%BD%AF%E8%80%83/" itemprop="url" rel="index"><span itemprop="name">软考</span></a>
-        </span>
-    </span>
-
-  
-</div>
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-          <h2 id="物理隔离技术原理与应用"><a href="#物理隔离技术原理与应用" class="headerlink" title="物理隔离技术原理与应用"></a>物理隔离技术原理与应用</h2><h3 id="物理隔离的核心概念与面临的安全风险"><a href="#物理隔离的核心概念与面临的安全风险" class="headerlink" title="物理隔离的核心概念与面临的安全风险"></a>物理隔离的核心概念与面临的安全风险</h3><p><strong>1. 概念与目的</strong></p>
-<ul>
-<li><strong>核心定义</strong>：在避免两台计算机或两个网络之间产生<strong>直接物理连通</strong>的前提下，依然能实现信息和数据的交换。</li>
-<li><strong>根本目的</strong>：阻断直接的在线网络攻击，避免敏感数据向外泄露，保障不同安全域之间的数据交换安全。</li>
-</ul>
-<p><strong>2. 面临的新型安全风险（重点防范对象）</strong><br>虽然物理隔离安全性极高，但并非绝对安全，主要面临以下威胁：</p>
-<ul>
-<li><strong>违规外联</strong>：内部人员私自拉网线或用无线网卡连接互联网。</li>
-<li><strong>U盘摆渡攻击</strong>：利用U盘作为介质，感染内网机并把机密数据“摆渡”出来（如“U盘泄密者”病毒）。</li>
-<li><strong>隔离设备自身漏洞</strong>：设备被DDoS攻击导致瘫痪，或黑客利用含有恶意代码的“数据文档”绕过物理隔离的审查机制。</li>
-<li><strong>侧信道攻击</strong>：将被隔离电脑的数据转化为声波、热量（如Bitwhisper技术 温度升降原理）、电磁波等模拟信号发射出去窃密。</li>
-</ul>
-<h3 id="物理隔离的十大实现机制与技术（核心考点）"><a href="#物理隔离的十大实现机制与技术（核心考点）" class="headerlink" title="物理隔离的十大实现机制与技术（核心考点）"></a>物理隔离的十大实现机制与技术（核心考点）</h3><p>根据技术演进和应用场景，隔离机制可分为终端级和网络级：</p>
-<p><strong>【早期/终端级隔离技术】</strong></p>
-<ol>
-<li><strong>专用计算机</strong>：专机专用，内网机绝对不联网，上网机绝对不连内网（最原始）。</li>
-<li><strong>多PC桌面</strong>：桌上放两台电脑，一台连内网，一台连外网。</li>
-<li><strong>线路切换器</strong>：通过A/B物理开关盒，手工拨动切换网线连接。</li>
-<li><strong>双硬盘</strong>：一台电脑装两个硬盘（各自装系统），靠硬件控制卡切换，<strong>缺点是每次切换必须重启电脑</strong>。</li>
-<li><strong>单硬盘内外分区</strong>：在IDE总线物理层加一块控制卡，截断信号，让电脑在任一时间只能访问指定的内网或外网分区。</li>
-</ol>
-<p><strong>【现代/网络级隔离技术】</strong></p>
-<ol>
-<li><strong>外网代理服务</strong>：专人/专机在外网搜集信息，然后手工用介质导入内网。</li>
-<li><strong>物理断开技术</strong>：通过电子开关实现，确保网络之间绝对没有直接或间接的连线。</li>
-<li><strong>协议隔离技术</strong>：<strong>剥离与重建</strong>。把TCP/IP等公共协议剥离掉，只提取纯应用数据，封装成厂商私有的<strong>专用协议</strong>传到对面，对面再剥离还原。（防范基于公共协议的攻击）。</li>
-<li><strong>信息摆渡技术</strong>：引入一个“中间缓存区”。<strong>A连缓存时，B断开；A断开后，B再连缓存获取数据</strong>。A和B永远不会同时连接。</li>
-<li><strong>网闸（GAP）</strong>：利用固态存储介质，通过开关控制读写，实现两个独立系统间的数据交换。</li>
-<li><strong>单向传输部件（光闸等）</strong>：极其严苛的技术。发送端只能发，接收端只能收，<strong>绝对物理单向，无任何反馈信号</strong>。 </li>
-</ol>
-<h3 id="三大主流物理隔离产品形态"><a href="#三大主流物理隔离产品形态" class="headerlink" title="三大主流物理隔离产品形态"></a>三大主流物理隔离产品形态</h3><p>目前市面上的商业产品主要分为以下三类：</p>
-<p><strong>1. 终端隔离产品（隔离卡/隔离PC）</strong></p>
-<ul>
-<li><strong>形态</strong>：隔离网卡或集成了隔离技术的主机。</li>
-<li><strong>原理</strong>：通过卡上的电子开关，以<strong>互斥</strong>的形式连通不同的硬盘和网络接口，实现一台电脑内网/外网的安全切换。</li>
-</ul>
-<p><strong>2. 网络隔离产品（安全隔离网闸）</strong></p>
-<ul>
-<li><strong>架构</strong>：经典的 <strong>2+1 架构</strong>（两台主机 + 一个专用隔离部件）。</li>
-<li><strong>原理</strong>：集成了应用代理、协议转换、内容过滤和信息摆渡等技术。常用于内网与外网的边界。</li>
-</ul>
-<p><strong>3. 网络单向导入产品（单向光闸）</strong></p>
-<ul>
-<li><strong>架构</strong>：双机架构（发送处理单元 + 单向传输部件 + 接收处理单元）。</li>
-<li><strong>原理</strong>：基于电信号或光信号，构建<strong>唯一的单向通道</strong>。数据只能从低密级网络单向流入高密级网络，反向绝对不通。</li>
-</ul>
-<h3 id="技术指标与典型应用场景"><a href="#技术指标与典型应用场景" class="headerlink" title="技术指标与典型应用场景"></a>技术指标与典型应用场景</h3><p><strong>1. 评价技术指标</strong><br>评估隔离设备好坏主要看三点：</p>
-<ul>
-<li><strong>安全功能</strong>：能不能有效隔离、有没有访问控制和内容过滤机制。</li>
-<li><strong>安全保障</strong>：产品的自身质量、漏洞评定、开发文档支持。</li>
-<li><strong>性能指标</strong>：<strong>硬件切换时间</strong>（切得快不快）、<strong>交换速率</strong>（传数据快不快）。</li>
-</ul>
-<p><strong>2. 典型应用场景实例</strong></p>
-<ul>
-<li><strong>个人办公（终端隔离）</strong>：政府工作人员电脑插一张物理隔离卡，平时连政务内网办公，需要查资料时一键切换连接互联网。</li>
-<li><strong>电子政务（网闸应用）</strong>：税务系统的<strong>政务内网</strong>和<strong>政务外网</strong>之间必须进行物理隔离。两者之间部署<strong>安全隔离网闸</strong>，网闸会切断通用的网络连接，将数据包“静态化”并进行严格的安全审查和病毒扫描后，才允许数据流入内网，保障核心税务数据绝对安全。</li>
-</ul>
-
-      
-    </div>
-
-    
-    
-    
-
-    <footer class="post-footer">
-        <div class="post-eof"></div>
-      
-    </footer>
-  </article>
-</div>
-
-
-
 
     
 
@@ -2305,6 +2170,155 @@ mjx-container[display="true"] + br {
 <li>配备备用发电机。</li>
 </ul>
 </li>
+</ol>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://zyufoye.github.io/2026/02/02/%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E4%BD%93%E7%B3%BB%E5%BB%BA%E8%AE%BE/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/uploads/kehan.jpg">
+      <meta itemprop="name" content="Aono">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Aono Note">
+      <meta itemprop="description" content="专注于网络安全学习与实践的个人博客，记录AI安全、攻防技术、漏洞分析、工具使用与踩坑经验。 不生产知识，只做知识的搬运工。">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | Aono Note">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2026/02/02/%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8%E4%BD%93%E7%B3%BB%E5%BB%BA%E8%AE%BE/" class="post-title-link" itemprop="url">网络安全体系建设</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-02-02 22:04:42 / 修改时间：22:05:11" itemprop="dateCreated datePublished" datetime="2026-02-02T22:04:42+08:00">2026-02-02</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%BD%AF%E8%80%83/" itemprop="url" rel="index"><span itemprop="name">软考</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h3 id="一、-国内核心标准：网络安全等级保护-2-0-MLPS-2-0"><a href="#一、-国内核心标准：网络安全等级保护-2-0-MLPS-2-0" class="headerlink" title="一、 国内核心标准：网络安全等级保护 2.0 (MLPS 2.0)"></a>一、 国内核心标准：网络安全等级保护 2.0 (MLPS 2.0)</h3><p>这是中国网络安全工作的“基本法”和最核心的合规要求。</p>
+<h4 id="1-核心流程与分级"><a href="#1-核心流程与分级" class="headerlink" title="1. 核心流程与分级"></a>1. 核心流程与分级</h4><ul>
+<li><strong>工作流程</strong>：定级、备案、建设整改、等级测评、监督检查。</li>
+<li><strong>定级方法</strong>：通过评估“业务信息安全”和“系统服务安全”受破坏后的侵害程度，综合判定。</li>
+<li><strong>五个安全等级</strong>（级别越高，保护越严）：<ul>
+<li>一级：用户自主保护级</li>
+<li>二级：系统审计保护级</li>
+<li>三级：安全标记保护级（<em>注：通常企业核心系统是三级</em>）</li>
+<li>四级：结构化保护级</li>
+<li>五级：访问验证保护级</li>
+</ul>
+</li>
+</ul>
+<h4 id="2-等保-2-0-的三大变化（重点）"><a href="#2-等保-2-0-的三大变化（重点）" class="headerlink" title="2. 等保 2.0 的三大变化（重点）"></a>2. 等保 2.0 的三大变化（重点）</h4><p>相比于旧版（1.0），2.0 标准做了重大升级：</p>
+<ol>
+<li><strong>对象范围扩大</strong>：不再只管传统电脑网络，把<strong>云计算、移动互联、物联网、工业控制系统</strong>全都管起来了（通用要求+扩展要求）。</li>
+<li><strong>防护架构升级</strong>：提出了<strong>“一个中心，三重防护”</strong>的架构：<ul>
+<li><strong>一个中心</strong>：安全管理中心。</li>
+<li><strong>三重防护</strong>：安全通信网络、安全区域边界、安全计算环境。</li>
+</ul>
+</li>
+<li><strong>强化“可信计算”</strong>：这是2.0的一大特色，要求从一级到四级都要逐步增加<strong>“可信验证”</strong>。<ul>
+<li>意思是从系统启动（引导程序）开始，到应用程序运行，每一步都要验证“你是你，你没被篡改”，一旦发现被篡改立刻报警。</li>
+</ul>
+</li>
+</ol>
+<h3 id="二、-行业应用案例：智慧城市安全体系"><a href="#二、-行业应用案例：智慧城市安全体系" class="headerlink" title="二、 行业应用案例：智慧城市安全体系"></a>二、 行业应用案例：智慧城市安全体系</h3><p>这是一个典型的<strong>复杂巨系统</strong>安全建设案例，强调“全方位、立体化”。</p>
+<ul>
+<li><strong>顶层设计</strong>：最上面是战略保障（法律、政策、标准）。</li>
+<li><strong>左右护法</strong>：<ul>
+<li>左边是<strong>管理体系</strong>（决策、组织、协调、评价）。</li>
+<li>右边是<strong>运营体系</strong>（实施、监测、应急、恢复）。</li>
+</ul>
+</li>
+<li><strong>核心技术柱（中间部分）</strong>：<br>采用了分层防护思想，从下到上依次为：<ol>
+<li><strong>物联感知层</strong>（摄像头、传感器安全）</li>
+<li><strong>网络通信层</strong>（传输安全）</li>
+<li><strong>计算存储层</strong>（云平台、服务器安全）</li>
+<li><strong>数据与服务融合层</strong>（数据隐私、融合安全）</li>
+<li><strong>智慧应用层</strong>（App、Web安全）</li>
+</ol>
+</li>
+<li><strong>基础支撑</strong>：最底下是密钥管理、身份认证（PKI/CA）等基础设施。</li>
+</ul>
+<h3 id="三、-国际管理标准：ISO-27000-ISMS"><a href="#三、-国际管理标准：ISO-27000-ISMS" class="headerlink" title="三、 国际管理标准：ISO 27000 (ISMS)"></a>三、 国际管理标准：ISO 27000 (ISMS)</h3><p>这是全球公认的信息安全<strong>管理</strong>体系标准，核心思想是<strong>动态循环</strong>。</p>
+<ul>
+<li><strong>核心逻辑：PDCA 循环</strong><ul>
+<li><strong>P (Plan) 计划</strong>：<strong>建立 ISMS</strong>。识别资产，评估风险，制定策略（比如决定要不要装防火墙）。</li>
+<li><strong>D (Do) 执行</strong>：<strong>实施和运行</strong>。把计划落到实处，进行日常管理。</li>
+<li><strong>C (Check) 检查</strong>：<strong>监视和评审</strong>。检查做得怎么样，有没有漏洞，效果好不好。</li>
+<li><strong>A (Act) 处理</strong>：<strong>维护和提升</strong>。根据检查结果进行纠正，预防再次发生，确保持续改进。</li>
+</ul>
+</li>
+<li><strong>总结</strong>：安全不是一次性的工作，而是一个螺旋上升的管理过程。</li>
+</ul>
+<h3 id="四、-国际技术框架：NIST-网络安全框架"><a href="#四、-国际技术框架：NIST-网络安全框架" class="headerlink" title="四、 国际技术框架：NIST 网络安全框架"></a>四、 国际技术框架：NIST 网络安全框架</h3><p>这是美国国家标准与技术研究院（NIST）提出的框架，主要用于关键基础设施保护，非常强调<strong>实战能力</strong>。</p>
+<p>它定义了网络安全的<strong>五个核心功能</strong>（IPDRR）：</p>
+<ol>
+<li><strong>识别 (Identify)</strong>：<strong>“知己知彼”</strong>。搞清楚自己有哪些资产、有什么风险、商业环境是怎样的。</li>
+<li><strong>保护 (Protect)</strong>：<strong>“扎好篱笆”</strong>。制定安全措施（访问控制、加密、培训），确保关键服务不挂。</li>
+<li><strong>检测 (Detect)</strong>：<strong>“即时发现”</strong>。通过持续监测，第一时间发现有没有网络安全事件发生。</li>
+<li><strong>响应 (Respond)</strong>：<strong>“快速行动”</strong>。发现出事了，立刻分析、缓解、沟通，把影响压到最小。</li>
+<li><strong>恢复 (Recover)</strong>：<strong>“亡羊补牢”</strong>。制定恢复计划，修好被破坏的功能，并从中吸取教训。</li>
+</ol>
+<h3 id="综合总结"><a href="#综合总结" class="headerlink" title="综合总结"></a>综合总结</h3><p>建设网络安全体系的四种维度：</p>
+<ol>
+<li><strong>要合规</strong>：必须遵守<strong>等保 2.0</strong>（中国法律底线）。</li>
+<li><strong>懂场景</strong>：像<strong>智慧城市</strong>那样，根据业务层次（感知、网络、应用）进行分层设计。</li>
+<li><strong>重管理</strong>：利用 <strong>ISO 27000 (PDCA)</strong> 确保流程不断优化。</li>
+<li><strong>强实战</strong>：利用 <strong>NIST (IPDRR)</strong> 提升从识别到恢复的闭环作战能力。</li>
 </ol>
 
       
